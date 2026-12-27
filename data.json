@@ -1,7 +1,7 @@
 {
   "slug": "japan-kyoto",
   "repo_dir": "",
-  "registry_count": 1563,
+  "registry_count": 2016,
   "org": {
     "id": "org:japan-kyoto",
     "name": "City of Kyoto",
@@ -1994,6 +1994,12 @@
           "score": 0.832352
         },
         {
+          "tech_id": "tech:regional-language-ai-dubbing-40be1ff0-d911-4dae-9f92-3d64ae037f77",
+          "title": "Regional Language AI Dubbing",
+          "summary": "AI dubbing for regional languages, translating and dubbing video content",
+          "score": 0.683857
+        },
+        {
           "tech_id": "tech:automated-foley-synthesis-263f5b04-34d6-4fd7-aaa5-b901c4968b78",
           "title": "Automated Foley Synthesis",
           "summary": "AI-generated sound effects synchronized frame-by-frame to video content",
@@ -2078,10 +2084,10 @@
           "score": 0.772883
         },
         {
-          "tech_id": "tech:multimodal-emotion-ai-b53c1cb7-ba44-4c09-b01e-1fdf79b0b67a",
-          "title": "Multimodal Emotion AI",
-          "summary": "Algorithms integrating facial, voice, body language, and biosignals for emotion interpretation",
-          "score": 0.726864
+          "tech_id": "tech:behavioral-sandbox-simulators-08f1057b-f6c1-4209-9c3d-692fdb5795eb",
+          "title": "Behavioral Sandbox Simulators",
+          "summary": "Virtual environments testing nudges and choice design on population behavior at scale",
+          "score": 0.66158
         }
       ]
     },
@@ -2102,6 +2108,18 @@
           "title": "Spatial Journalism",
           "summary": "Immersive news using volumetric video and spatial audio for embodied presence",
           "score": 0.711405
+        },
+        {
+          "tech_id": "tech:spatial-computing-headsets-18bf0753-e08e-4fe6-af0e-4902fec6e795",
+          "title": "Spatial Computing Headsets",
+          "summary": "Mixed reality headsets blending digital content with real-world environments for immersive storytelling",
+          "score": 0.716759
+        },
+        {
+          "tech_id": "tech:synthetic-media-detection-systems-459e8575-feed-43a8-b910-d192a5734f2d",
+          "title": "Synthetic Media Detection Systems",
+          "summary": "AI systems detecting synthetic media, facing an arms race with generation techniques",
+          "score": 0.655569
         }
       ]
     },
@@ -2224,6 +2242,12 @@
           "title": "Autonomous Field Robots",
           "summary": "Robots for precision farming: harvesting, weeding, and crop monitoring",
           "score": 0.701202
+        },
+        {
+          "tech_id": "tech:ai-supply-chain-orchestration-43b75a10-199b-46be-9506-df072398b9d9",
+          "title": "AI Supply Chain Orchestration",
+          "summary": "AI systems autonomously coordinating logistics operations across supply chains",
+          "score": 0.64618
         }
       ]
     },
@@ -2325,38 +2349,6 @@
       "adjacent_neighbors": []
     },
     {
-      "tech_id": "tech:sensor-arrays-3f66b9eb-d084-40b0-9b0d-609925122946",
-      "relevance": "high",
-      "discovery_hop": "direct",
-      "org_context": "Provides continuous heat, smoke, humidity, and structural-dryness monitoring in National Treasure wooden halls.",
-      "status": "active",
-      "last_scanned_at": null,
-      "canonical_title": "Sensor Arrays",
-      "canonical_summary": "Multi-domain detection systems operating across electromagnetic and non-EM sensing modalities",
-      "collection_label": null,
-      "metric1": 5,
-      "adjacent_neighbors": [
-        {
-          "tech_id": "tech:remote-weapons-system-disabling-81c9632c-ea11-4b32-ac91-aae22600b42d",
-          "title": "Remote Weapons System Disabling",
-          "summary": "Reported UAP capability to remotely disable aircraft avionics, weapons systems, and military electronics during encounte",
-          "score": 0.743649
-        },
-        {
-          "tech_id": "tech:cloaking-e2cb3b89-3fcb-49da-97f6-fd18835e9983",
-          "title": "Cloaking",
-          "summary": "Reducing detection across optical, radar, infrared, and other electromagnetic sensing modes",
-          "score": 0.741486
-        },
-        {
-          "tech_id": "tech:directed-energy-paralysis-arrays-bd46c872-d905-426a-9fa7-e33611c01103",
-          "title": "Directed-Energy Paralysis Arrays",
-          "summary": "Non-lethal beam systems claimed to temporarily disrupt neuromuscular control in biological targets",
-          "score": 0.698864
-        }
-      ]
-    },
-    {
       "tech_id": "tech:urban-digital-twins-32f363e7-6078-4c77-bacb-aa34112f5d7e",
       "relevance": "medium",
       "discovery_hop": "direct",
@@ -2397,7 +2389,6 @@
       "summary": "During Japan's nationwide Cultural Property Fire Prevention Campaign, five Kyoto shrines and temples including Kiyomizu-dera ran live water-spray fire drills.",
       "observed_at": "2024-01-24",
       "tech_ids": [
-        "tech:sensor-arrays-3f66b9eb-d084-40b0-9b0d-609925122946",
         "tech:satellite-based-ai-bushfire-detection-2e115920-6554-4341-83ed-d73fa6630277"
       ],
       "target_node_ids": [
@@ -2900,8 +2891,7 @@
       "summary": "Weathernews forecast on September 3, 2026 that warmer nationwide temperatures would delay peak autumn foliage in Arashiyama, Kyoto to around November 24.",
       "observed_at": "2026-09-08",
       "tech_ids": [
-        "tech:climate-adaptive-infrastructure-3b32ed53-f7ec-4bd5-a1e4-5f18d39f7434",
-        "tech:sensor-arrays-3f66b9eb-d084-40b0-9b0d-609925122946"
+        "tech:climate-adaptive-infrastructure-3b32ed53-f7ec-4bd5-a1e4-5f18d39f7434"
       ],
       "target_node_ids": [
         "kyoto-basin-environment",
@@ -3609,7 +3599,7 @@
       "added_at": "2026-12-26"
     }
   ],
-  "built_at": "2026-12-26T19:21:02.460Z",
+  "built_at": "2026-12-27T14:17:57.775Z",
   "implications": [
     {
       "id": "imp-sig-20240124-kiyomizu-fire-drill",
@@ -4065,7 +4055,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:japan-kyoto",
-    "checked_at": "2026-12-26T19:21:02.391Z",
+    "checked_at": "2026-12-27T14:17:57.747Z",
     "gaps": [
       {
         "kind": "unlinked_challenge",
@@ -4144,12 +4134,6 @@
         "severity": "high",
         "entity_id": "tech:participatory-planning-platforms-9f6c151e-9498-443c-842a-dc4744b05a1b",
         "message": "High-relevance technology 'tech:participatory-planning-platforms-9f6c151e-9498-443c-842a-dc4744b05a1b' has never been scanned for signals."
-      },
-      {
-        "kind": "stale_high_relevance_tech",
-        "severity": "high",
-        "entity_id": "tech:sensor-arrays-3f66b9eb-d084-40b0-9b0d-609925122946",
-        "message": "High-relevance technology 'tech:sensor-arrays-3f66b9eb-d084-40b0-9b0d-609925122946' has never been scanned for signals."
       },
       {
         "kind": "stale_measure",
@@ -4540,113 +4524,6 @@
         }
       ]
     },
-    "tech:multimodal-emotion-ai-b53c1cb7-ba44-4c09-b01e-1fdf79b0b67a": {
-      "level": 7,
-      "explainer": "multimodal-emotion-ai",
-      "explainer_text": {
-        "headline": "Face, voice, body language and biosignals are fused into one reading of emotion.",
-        "caption": "Reading the channels together tackles ambiguity that single-channel or self-reporting methods struggle to capture."
-      },
-      "description": [
-        "Multimodal Emotion AI represents a sophisticated approach to understanding human emotional states by simultaneously analyzing multiple channels of affective expression. These algorithms integrate data from facial micro-expressions, vocal prosody, body language, and physiological signals, leveraging deep learning to fuse disparate data streams into coherent emotional assessments. The cross-cultural dimension is critical, requiring training datasets that encompass globally diverse populations to avoid cultural biases.",
-        "The primary challenge these systems address is the inherent ambiguity and complexity of human emotional expression, which traditional single-channel or self-reporting methods struggle to capture. This capability enables more responsive and empathetic interactions across various domains, from adaptive learning systems to automotive interfaces that detect driver stress. Recent research focuses on adaptive models for edge AI and cross-cultural robustness, enhancing practical deployment.",
-        "Current applications span call centers, therapeutic settings, and market research, with automotive manufacturers exploring integration into driver monitoring systems. As privacy concerns evolve, the technology is moving toward more consent-based, transparent implementations, ultimately enabling more emotionally intelligent interactions."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1967",
-          "event": "Mehrabian and Ferris measured how listeners infer attitude from facial expression and tone of voice together. The two channels contributed in a 3:2 ratio. This is an early report that affect is carried and decoded across combined nonverbal channels.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Albert_Mehrabian",
-            "title": "Albert Mehrabian"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1995",
-          "event": "Picard (MIT Media Lab) formulated affective computing, proposing models for computer recognition of human emotion and applications in learning, HCI and health.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://vismod.media.mit.edu/pub/tech-reports/TR-321-ABSTRACT.html",
-            "title": "TR#321: Affective Computing"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1998-04",
-          "event": "Chen, Huang, Miyasato and Nakatsu reported audio plus video emotion recognition, with higher rates than either modality alone, at IEEE FG 1998 in Nara.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://search.isc.ac/inventory/49/2861469.htm",
-            "title": "Multimodal human emotion/expression recognition (IEEE FG 1998 record)"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2005",
-          "event": "Kapoor and Picard built a multi-sensor system that fuses face, posture and computer activity to classify interest in children solving an educational puzzle on a computer. Fusion gave over 86% accuracy, above any single modality. The page does not state whether the setting was a school.",
-          "confidence": "low",
-          "source": {
-            "url": "http://www.media.mit.edu/publications/multimodal-affect-recognition-in-learning-environments-2/",
-            "title": "Multimodal Affect Recognition in Learning Environments"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2009",
-          "event": "Arroyo, Cooper, Burleson, Woolf et al. ran a math tutor with four emotion sensors (face camera, posture chair, pressure mouse, skin-conductance bracelet) in two classroom experiments in real schools. Sensor data predicted over 60% of the variance in students' self-reported emotions.",
-          "confidence": "high",
-          "source": {
-            "url": "https://edweek.org/policy-politics/scholars-test-emotion-sensitive-tutoring-software/2009/12",
-            "title": "Scholars Test Emotion-Sensitive Tutoring Software"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2019-01",
-          "event": "Kia, with the MIT Media Lab Affective Computing group, showed the R.E.A.D. system at CES 2019. It reads driver emotion from facial expression, heart rate and electrodermal activity and adapts the cabin in real time. It ran in a mockup interior.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://cleantechnica.com/2019/01/25/kia-r-e-a-d-s-your-moods-adapts-the-interior/",
-            "title": "Kia R.E.A.D.s Your Moods & Adapts The Interior"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2021,
-          "statement": "AI can now measure biomarkers that suggest a person’s emotional state, such as agitation, sadness, or giddiness.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Simulating Empathy and Emotion",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-004"
-        },
-        {
-          "year": 2022,
-          "statement": "AI can now measure biomarkers that suggest a person’s emotional state, such as agitation, sadness, or giddiness.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Simulating Empathy and Emotion",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-020"
-        },
-        {
-          "year": 2023,
-          "statement": "AI can now measure biomarkers that suggest a person’s emotional state, such as agitation, sadness, or giddiness.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Simulating Empathy and Emotion",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-327"
-        }
-      ]
-    },
     "tech:spatial-journalism-d65b695f-6a11-4a9e-a6e6-d59d4cf39810": {
       "level": 7,
       "explainer": "spatial-journalism",
@@ -4709,6 +4586,83 @@
             "url": "https://www.moguravr.com/nyt-model-ar/",
             "title": "NYT model AR (Ashley Graham volumetric AR)"
           }
+        }
+      ]
+    },
+    "tech:spatial-computing-headsets-18bf0753-e08e-4fe6-af0e-4902fec6e795": {
+      "level": 8,
+      "explainer": "spatial-computing-headsets",
+      "explainer_text": {
+        "headline": "The headset senses the room and draws digital objects into your view of it.",
+        "caption": "A virtual element can stay anchored to a real spot, so a story can use the furniture already in the room."
+      },
+      "description": [
+        "Spatial computing headsets merge digital content with physical spaces, transforming entertainment with immersive storytelling and interactive experiences. These devices use advanced sensors and displays to overlay computer-generated imagery onto the user's real-world view, enabling virtual elements to interact realistically with the environment. Unlike VR, they offer a passthrough view of the surroundings, allowing for seamless integration of digital and physical realms.",
+        "This technology addresses the long-standing industry challenge of creating deeply immersive entertainment accessible in homes. It empowers creators to anchor narratives to specific locations, turning any room into a venue for unique experiences like virtual concerts or interactive games that incorporate physical furniture. This shifts the economics of premium content, reducing reliance on dedicated venues and enabling new distribution models.",
+        "Early adoption focuses on premium narratives and live events, with hybrid formats combining traditional and spatial elements. As display and processing technologies advance, photorealism is increasing, blurring the lines between physical and digital. Spatial computing headsets are positioned to become a significant platform for premium, interactive content, potentially rivaling traditional screens as production and distribution mature."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1968",
+          "event": "Ivan Sutherland and students built a head-tracked, partly see-through stereoscopic head-mounted display that overlaid computer graphics on the real room.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/The_Sword_of_Damocles_(virtual_reality)",
+            "title": "The Sword of Damocles (virtual reality)"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1968",
+          "event": "The first fully functional integrated HMD system (display, head tracker, computer) was operational by the end of the 1960s.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/The_Sword_of_Damocles_(virtual_reality)",
+            "title": "The Sword of Damocles (virtual reality)"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2015-01-21",
+          "event": "Microsoft showed working HoloLens mixed reality headset prototypes in press hands-on demos.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Microsoft_HoloLens",
+            "title": "Microsoft HoloLens"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2016-03-30",
+          "event": "Microsoft began shipping the $3,000 HoloLens Development Edition to developers.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.pcworld.com/article/420314/hololens-is-here-microsoft-begins-shipping-hardware-to-developers.html",
+            "title": "HoloLens is here: Microsoft begins shipping hardware to developers"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "Head-mounted displays (HMDs), which offer more robust, immersive functionality than smart glasses but are too cumbersome and restrictive for casual use on the go, are more commonly worn in controlled workplace environments or for relatively stationary entertainment and gaming.",
+          "verdict": "renamed",
+          "about": {
+            "title": "HMDs, VR Headsets, and Smart Helmets",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-206"
+        },
+        {
+          "year": 2024,
+          "statement": "While early virtual reality headsets offered consumers an escapist diversion, the technology is maturing, and developers are now targeting more pragmatic industries and experiences.",
+          "verdict": null,
+          "about": {
+            "title": "Headsets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-131"
         }
       ]
     },
@@ -4776,108 +4730,6 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
-        }
-      ]
-    },
-    "tech:demand-responsive-transit-drt-a4423a87-32b8-4d36-9a22-7f21844f69dd": {
-      "level": 8,
-      "explainer": "demand-responsive-transit-drt",
-      "explainer_text": {
-        "headline": "Live requests reshape the route, so a shared vehicle goes where riders are.",
-        "caption": "People heading in similar directions share a ride, even where scattered trips would mean awkward transfers on fixed routes."
-      },
-      "description": [
-        "Demand-Responsive Transit (DRT) provides flexible public transportation that dynamically adjusts routes and schedules based on real-time passenger requests. It merges the cost-effectiveness of traditional public transit with the convenience of on-demand services. DRT systems employ sophisticated algorithms to process user requests, track vehicle locations, and account for traffic conditions, enabling dynamic routing for shared vehicles. These vehicles adapt their paths in real-time to meet demand, picking up multiple passengers traveling in similar directions. Users typically book rides via mobile applications, receiving estimated pickup times and designated virtual stops.",
-        "For urban and regional mobility planning, DRT significantly enhances service frequency and expands coverage, making public transport a viable option in suburban, rural, and off-peak settings. It is particularly effective in areas with dispersed origins and destinations where fixed-route systems necessitate inconvenient transfers. Furthermore, DRT systems generate granular data on travel patterns, offering valuable insights for infrastructure investment and service optimization.",
-        "As of mid-2026, numerous cities have transitioned DRT services from pilot phases to full operational status. These deployments encompass a range of applications, from serving as feeder services in suburban areas to establishing comprehensive community-wide transit networks. The technology is now demonstrably operational in real-world conditions."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1971",
-          "event": "MIT Project CARS (Computer Aided Routing System) group reported scheduling algorithms for a dial-a-ride system, programmed and tested in simulation, under UMTA project MASS-MTD-6.",
-          "confidence": "low",
-          "source": {
-            "url": "https://find.library.upenn.edu/catalog/991173213503681",
-            "title": "Scheduling algorithms for a dial-a-ride system (USL TR 70-13)"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1973-10",
-          "event": "GO Transit launched its dial-a-bus service, first in Bay Ridges, Pickering. Riders phoned ahead and a minibus came to the door within a zone, six days a week until 1976.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.metrolinx.com/en/discover/dialing-back-in-time:-go%E2%80%99s%20--dial-a-bus-service",
-            "title": "Dialing back in time: GO's dial-a-bus service"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2017-11-08",
-          "event": "Arlington, Texas and West Sacramento selected Via by competitive procurement for a turnkey app-based on-demand transit service. Arlington's launched in 2017-12 and replaced a single bus route.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ridewithvia.com/news/via-tapped-to-launch-first-ever-on-demand-public-transit-system-as-alternative-to-bus-service-in-two-u-s-cities",
-            "title": "Via tapped to launch first-ever on-demand public transit system as alternative to bus service in two U.S. cities"
-          }
-        }
-      ]
-    },
-    "tech:autonomous-public-transit-cc1df3c5-d8bf-46a5-9231-3c3623006749": {
-      "level": 8,
-      "explainer": "autonomous-public-transit",
-      "explainer_text": {
-        "headline": "Without a driver for each vehicle, a city can run smaller shuttles more often.",
-        "caption": "AI reads LiDAR, radar, cameras and GPS to steer, though service today is limited to pilots and early deployments in places such as campuses and airports."
-      },
-      "description": [
-        "Autonomous public transit involves self-driving buses and shuttles that navigate urban routes using AI and sensor arrays. This technology aims to create more efficient transit networks by integrating autonomous driving capabilities with traditional mass transportation. Vehicles use LiDAR, radar, cameras, and GPS, coupled with AI and machine learning, to operate in urban settings, either on dedicated corridors or in mixed traffic.",
-        "The primary driver for this technology is the high operational cost of human drivers in conventional transit systems. By reducing or eliminating driver requirements, cities can potentially extend service hours, increase frequency, and offer more flexible first-mile/last-mile solutions. It also addresses driver shortages and can improve service reliability. Right-sizing vehicles for demand and integrating electric powertrains further enhance efficiency and sustainability.",
-        "Pilot programs and limited commercial deployments are active in controlled environments like university campuses and airport terminals. Challenges remain in regulatory approval, public acceptance, and navigating complex, unpredictable mixed-traffic scenarios in full urban deployments. A gradual rollout is expected, starting with geofenced routes and expanding as technology and regulations mature."
-      ],
-      "history": [
-        {
-          "level": 6,
-          "reached_on": "1997-08",
-          "event": "NAHSC Demo '97 on the I-15 HOV lanes near San Diego showed fully automated buses working on a real roadway segment.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://staff.washington.edu/jbs/itrans/ahsdemo1.htm",
-            "title": "An Overview of Automated Highway Demonstration '97"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1999-02",
-          "event": "The Rivium ParkShuttle in Capelle aan den IJssel and Rotterdam began carrying daily passengers on a dedicated lane with automated driverless vehicles, run by Connexxion with FROG vehicles.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/ParkShuttle",
-            "title": "ParkShuttle"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2016-05",
-          "event": "Navya's Arma driverless shuttle was sold to and used by a customer: EDF replaced a diesel bus with an Arma at the Civaux nuclear plant, and the Arma was offered for sale.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://cleantechnica.com/2016/05/16/first-autonomous-electric-vehicle-hits-the-road/",
-            "title": "First Autonomous Electric Vehicle Hits The Road"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2018,
-          "statement": "Self-Driving Bus reaches widespread global use around 2030",
-          "verdict": null,
-          "about": {
-            "title": "Self-Driving Bus",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/envisioning-2071-2018-115"
         }
       ]
     },
@@ -5637,150 +5489,6 @@
         }
       ]
     },
-    "tech:ai-assisted-live-translation-603d732d-503a-4f85-b388-79d03db290eb": {
-      "level": 7,
-      "explainer": "ai-assisted-live-translation",
-      "explainer_text": {
-        "headline": "The words change language while the speaker's voice is carried across.",
-        "caption": "Listeners hear translated speech that keeps the original tone and pacing, and on video the mouth is redrawn to match the new sounds."
-      },
-      "description": [
-        "This technology integrates Automatic Speech Recognition (ASR), Machine Translation (MT), voice cloning, and real-time lip reanimation to enable speakers to address global audiences without human interpreters. The system analyzes the source audio stream, generates translated speech that preserves the original tone and pacing, and, when video is available, modifies mouth movements to match the phonemes of the target language. Latency is minimized to under a few seconds through streaming-optimized transformer architectures and GPU acceleration.",
-        "Applications are emerging in esports broadcasts, K-pop showcases, and enterprise webinars, facilitating simultaneous multilingual streams and expanding reach. Conferences can offer localized captions and optional dubbed audio via mobile devices, while streaming platform creators can provide instant translation for diverse fan bases. The system also functions as an accessibility tool, generating sign-language avatars or simplified language summaries.",
-        "Governance is a key consideration, with rights holders requiring consent and residuals for voice cloning. Some regulators, such as those in the EU, mandate quality audits to prevent misinformation. Vendors provide dashboards detailing latency, confidence scores, and translation glossaries for human moderation. As the tooling matures, AI live translation is expected to become as common as closed captioning, contingent on platforms maintaining clear disclosure and opt-out options."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1983",
-          "event": "NEC showed speech translation (an interpreting telephone) as a concept exhibit at ITU Telecom '83 in Geneva. This formulated the application with no tested system.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Speech_translation",
-            "title": "Speech translation (History section)"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2012-11",
-          "event": "Microsoft Research head Rick Rashid demonstrated live English-to-Mandarin speech translation on stage, with synthesis that personalised the output to sound like his own voice (about 3 s delay per press reports).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.microsoft.com/en-us/translator/blog/2012/11/12/breakthroughs-in-translating-speech-from-our-research-teams",
-            "title": "Breakthroughs in translating speech from our research teams"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2023-11-30",
-          "event": "Meta released the Seamless system: SeamlessStreaming (about 2 s latency) and SeamlessExpressive (keeps vocal style and prosody), with a public demo of the full prototype.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ai.meta.com/blog/seamless-communication/",
-            "title": "Seamless Communication"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2025-05-20",
-          "event": "Google began a beta of real-time speech translation in Google Meet for consumer AI subscribers. The translated audio keeps the speaker's voice, tone and expression.",
-          "confidence": "high",
-          "source": {
-            "url": "https://techcrunch.com/2025/05/20/google-meet-is-getting-real-time-speech-translation",
-            "title": "Google Meet is getting real-time speech translation"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 1999,
-          "statement": "Listening machines can also translate what is being said into another language in real time, so they are commonly used by hearing people as well.",
-          "verdict": "partial",
-          "about": {
-            "title": "Real-time language translation",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/kurzweil-1999-055"
-        },
-        {
-          "year": 2005,
-          "statement": "We’ll have real-time translation of foreign languages, essentially subtitles on the world.",
-          "verdict": "partial",
-          "about": {
-            "title": "Real-time translation",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/kurzweil-2005-008"
-        }
-      ]
-    },
-    "tech:biometric-digital-national-identity-systems-4454eab2-aab7-4073-b5ec-b0ffafc673a4": {
-      "level": 9,
-      "explainer": "biometric-digital-national-identity-systems",
-      "explainer_text": {
-        "headline": "A biometric enrolment becomes one national ID that many services can build on.",
-        "caption": "Nigeria's system passed 100 million enrolments by July 2026, while the linking of services to national IDs is still under way."
-      },
-      "description": [
-        "As of late 2026, Nigeria, Ghana, and Kenya are actively deploying national biometric identity systems. Nigeria's National Identification Number (NIN) system, managed by the NIMC, has surpassed 100 million enrollments as of July 2026. Ghana's national ID program, the Ghana Card, is a biometric system operational by December 2026. Kenya's Maisha Namba, which reportedly replaced the Huduma Namba, is also a key digital ID initiative, having been extended to children aged 7 to 17 in June 2026.",
-        "These national identity systems are establishing a foundational digital identity layer. This layer is crucial for enabling access to a range of essential services, including financial inclusion, government welfare programs, SIM card registration, and various other digital services. The significant enrollment figures, particularly in Nigeria, demonstrate the scale at which these foundational identity infrastructures are being built.",
-        "The adoption and expansion of these systems highlight a growing trend in public sector technology adoption for identity management. While enrollment numbers are substantial, the full integration and universal accessibility of all potential services remain ongoing processes. The systems in Nigeria, Ghana, and Kenya represent functional prototypes within their operational national environments."
-      ],
-      "history": [
-        {
-          "level": 7,
-          "reached_on": "1988",
-          "event": "Botswana inaugurated an automated fingerprint identification system (AFIS) for the Omang national ID cards to preclude duplicate registrations.",
-          "confidence": "low",
-          "source": {
-            "url": "https://apc.org/node/40247",
-            "title": "APC article on Botswana national ID (Omang)"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "1998-07",
-          "event": "Botswana's New Omang national ID system with AFIS went live. Face Technologies won the contract, with Sagem AFIS software. Cards carried photo and thumbprint, and over 450,000 were completed by July 1999.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://itweb.co.za/article/botswana-id-cards-take-on-a-new-face/KBpdg7pPrW97LEew",
-            "title": "Botswana ID cards take on a new face"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2026-07",
-          "event": "Nigeria's NIMC reported more than 136 million Nigerians and legal residents enrolled in the National Identity Database. Ghana, Kenya, South Africa and Botswana also run biometric national IDs.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://idtechwire.com/nigeria-intensifies-national-digital-id-enrolment-under-new-nimc-act/",
-            "title": "Nigeria intensifies national digital ID enrolment under new NIMC act"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2022,
-          "statement": "Digital identity systems authenticate citizens and enable them to interact with their government and its private sector partners.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Digital Identity Programs",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-290"
-        },
-        {
-          "year": 2023,
-          "statement": "Digital identity systems authenticate citizens and enable them to interact with their government and its privatesector partners.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Digital Identity Programs",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-491"
-        }
-      ]
-    },
     "tech:climate-adaptive-infrastructure-3b32ed53-f7ec-4bd5-a1e4-5f18d39f7434": {
       "level": 7,
       "explainer": "climate-adaptive-infrastructure",
@@ -6297,82 +6005,6 @@
         }
       ]
     },
-    "tech:micromobility-29dda8e2-53c0-4b29-a21e-0e62d9add147": {
-      "level": 9,
-      "explainer": "micromobility",
-      "explainer_text": {
-        "headline": "A small, light electric vehicle gets through crowded streets by bypassing the traffic.",
-        "caption": "It typically stays below 25 km/h, serving urban trips and last-mile delivery with less demand for parking."
-      },
-      "description": [
-        "Micromobility refers to compact, usually electrically assisted vehicles designed for short urban journeys, spanning docked and dockless shared e-scooters, e-bikes, and light electric cargo trikes. Connected fleet telematics and swappable batteries have turned micromobility into an established urban transit layer.",
-        "Cities deploy micromobility to cut short car trips, feed rail and bus corridors, and decarbonize urban parcel delivery. Adoption and safety rely heavily on dedicated street infrastructure, clear municipal permitting, and battery fire-safety standards."
-      ],
-      "history": [
-        {
-          "level": 6,
-          "reached_on": "1881-04-19",
-          "event": "Gustave Trouvé tested an electric tricycle (Siemens motor, lead-acid batteries on a pedal tricycle) on rue Valois in central Paris.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Gustave_Trouv%C3%A9",
-            "title": "Gustave Trouvé"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1965",
-          "event": "The Provo group released fifty white bicycles for free public use in Amsterdam, the first bike-sharing trial (most were taken within about a month).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Bicycle-sharing_system",
-            "title": "Bicycle-sharing system"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "1993-11-01",
-          "event": "Yamaha began selling the PAS power-assist bicycle in Kanagawa, Shizuoka and Hyogo prefectures, with national sales in April 1994.",
-          "confidence": "high",
-          "source": {
-            "url": "http://global.yamaha-motor.com/stories/history/stories/0035.html",
-            "title": "Yamaha Motor history: PAS"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2008",
-          "event": "Annual e-bike sales in China rose from 56,000 units in 1998 to over 21 million in 2008, from many manufacturers.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Electric_bicycle",
-            "title": "Electric bicycle"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "The pandemic saw public transit ridership plummet and accelerated the trend toward micromobility options like electric bicycles and scooters.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Micromobility",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-642"
-        },
-        {
-          "year": 2024,
-          "statement": "Micromobility refers to compact personal transportation, like bicycles, skates, and scooters, and companies are making it easier for people to use these devices for greener daily commutes.",
-          "verdict": null,
-          "about": {
-            "title": "Micromobility",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-346"
-        }
-      ]
-    },
     "tech:participatory-planning-platforms-9f6c151e-9498-443c-842a-dc4744b05a1b": {
       "level": 7,
       "explainer": "participatory-planning-platforms",
@@ -6434,61 +6066,6 @@
           "source": {
             "url": "https://www.maptionnaire.com/customer-stories/helsinki-community-engagement-tool",
             "title": "Helsinki community engagement tool (Maptionnaire customer story)"
-          }
-        }
-      ]
-    },
-    "tech:satellite-based-ai-bushfire-detection-2e115920-6554-4341-83ed-d73fa6630277": {
-      "level": 7,
-      "explainer": "satellite-based-ai-bushfire-detection",
-      "explainer_text": {
-        "headline": "AI on board the satellite reads thermal images in orbit and can identify a fire within a minute of ignition.",
-        "caption": "Earlier detection gives emergency crews a chance to act before a remote fire becomes uncontrollable."
-      },
-      "description": [
-        "Australia is deploying advanced satellite systems for bushfire detection, spurred by extreme fire events. The Kanyini satellite, developed with the University of South Australia, features onboard AI that processes thermal imagery in orbit, enabling fire identification within a minute of ignition. This contrasts with traditional methods that suffer hours of delay in remote areas. The Google-backed FireSat constellation, launched by Muon Space, also began detecting Australian wildfires in July 2025, providing real-time data on fire characteristics.",
-        "This rapid detection capability is critical for Australia's vast, sparsely populated landscapes where fires can escalate significantly before being noticed. By reducing detection latency from hours to minutes, these systems allow for faster emergency response, potentially preventing fires from becoming uncontrollable. The innovation is driven by Australia's unique bushfire challenges, creating technology with significant export potential to other fire-prone regions worldwide, including California and the Mediterranean.",
-        "The convergence of edge AI, advanced thermal sensing, and low Earth orbit satellite constellations positions this technology as a dual-use capability, applicable to both environmental monitoring and defense surveillance. While operational, the systems are still prototypes in a real-world context, with ongoing refinement expected."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1981",
-          "event": "Jeff Dozier published the bi-spectral sub-pixel method. It uses the 3.7 µm and 11 µm satellite channels to estimate the temperature and size of a hot source smaller than a pixel. This is the physical principle behind satellite fire hotspot detection.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.mdpi.com/2072-4292/5/9/4423",
-            "title": "VIIRS Nightfire: Satellite Pyrometry at Night"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2024-04-29",
-          "event": "UniSA-led team (Lu, Peters et al.) published in IEEE JSTARS a lightweight onboard AI smoke-detection model for the Kanyini HyperScout-2 CubeSat, tested by emulation on simulated bushfire imagery.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.eurekalert.org/news-releases/1047148",
-            "title": "Fighting fires from space in record time: how AI could prevent a repeat of Australia's devastating wildfires"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2024-06-10",
-          "event": "UniSA-led team built a hardware ground emulator of the Kanyini HS2 imager's onboard AI module (Raspberry Pi with Intel Neural Compute Stick 2) and ran the VIB_SD smoke-detection model on it.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.optica-opn.org/home/newsroom/2024/june/space-based_detection_of_wildfire_smoke/",
-            "title": "Space-based detection of wildfire smoke"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2026-06",
-          "event": "SmartSat CRC's SmokeScout onboard AI fire/smoke detection model was deployed on Loft Orbital's YAM-6 satellite for its first space mission; results were still pending.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.innovationplaces.sa.gov.au/news/from-invention-to-impact/",
-            "title": "From invention to impact: the game-changing technology spotting fires in minutes"
           }
         }
       ]
@@ -6707,8 +6284,6 @@
         }
       ]
     },
-    "tech:remote-weapons-system-disabling-81c9632c-ea11-4b32-ac91-aae22600b42d": {},
-    "tech:cloaking-e2cb3b89-3fcb-49da-97f6-fd18835e9983": {},
     "tech:urban-digital-twin-platforms-636fd484-5433-4a50-894b-cad8cf1e8750": {
       "level": 7,
       "explainer": "urban-digital-twins",
@@ -6856,7 +6431,353 @@
         }
       ]
     },
-    "tech:sensor-arrays-3f66b9eb-d084-40b0-9b0d-609925122946": {},
+    "tech:ai-assisted-live-translation-603d732d-503a-4f85-b388-79d03db290eb": {
+      "level": 7,
+      "explainer": "ai-assisted-live-translation",
+      "explainer_text": {
+        "headline": "The words change language while the speaker's voice is carried across.",
+        "caption": "Listeners hear translated speech that keeps the original tone and pacing, and on video the mouth is redrawn to match the new sounds."
+      },
+      "description": [
+        "This technology integrates Automatic Speech Recognition (ASR), Machine Translation (MT), voice cloning, and real-time lip reanimation to enable speakers to address global audiences without human interpreters. The system analyzes the source audio stream, generates translated speech that preserves the original tone and pacing, and, when video is available, modifies mouth movements to match the phonemes of the target language. Latency is minimized to under a few seconds through streaming-optimized transformer architectures and GPU acceleration.",
+        "Applications are emerging in esports broadcasts, K-pop showcases, and enterprise webinars, facilitating simultaneous multilingual streams and expanding reach. Conferences can offer localized captions and optional dubbed audio via mobile devices, while streaming platform creators can provide instant translation for diverse fan bases. The system also functions as an accessibility tool, generating sign-language avatars or simplified language summaries.",
+        "Governance is a key consideration, with rights holders requiring consent and residuals for voice cloning. Some regulators, such as those in the EU, mandate quality audits to prevent misinformation. Vendors provide dashboards detailing latency, confidence scores, and translation glossaries for human moderation. As the tooling matures, AI live translation is expected to become as common as closed captioning, contingent on platforms maintaining clear disclosure and opt-out options."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1983",
+          "event": "NEC showed speech translation (an interpreting telephone) as a concept exhibit at ITU Telecom '83 in Geneva. This formulated the application with no tested system.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Speech_translation",
+            "title": "Speech translation (History section)"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2012-11",
+          "event": "Microsoft Research head Rick Rashid demonstrated live English-to-Mandarin speech translation on stage, with synthesis that personalised the output to sound like his own voice (about 3 s delay per press reports).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.microsoft.com/en-us/translator/blog/2012/11/12/breakthroughs-in-translating-speech-from-our-research-teams",
+            "title": "Breakthroughs in translating speech from our research teams"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2023-11-30",
+          "event": "Meta released the Seamless system: SeamlessStreaming (about 2 s latency) and SeamlessExpressive (keeps vocal style and prosody), with a public demo of the full prototype.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ai.meta.com/blog/seamless-communication/",
+            "title": "Seamless Communication"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2025-05-20",
+          "event": "Google began a beta of real-time speech translation in Google Meet for consumer AI subscribers. The translated audio keeps the speaker's voice, tone and expression.",
+          "confidence": "high",
+          "source": {
+            "url": "https://techcrunch.com/2025/05/20/google-meet-is-getting-real-time-speech-translation",
+            "title": "Google Meet is getting real-time speech translation"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 1999,
+          "statement": "Listening machines can also translate what is being said into another language in real time, so they are commonly used by hearing people as well.",
+          "verdict": "partial",
+          "about": {
+            "title": "Real-time language translation",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/kurzweil-1999-055"
+        },
+        {
+          "year": 2005,
+          "statement": "We’ll have real-time translation of foreign languages, essentially subtitles on the world.",
+          "verdict": "partial",
+          "about": {
+            "title": "Real-time translation",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/kurzweil-2005-008"
+        }
+      ]
+    },
+    "tech:autonomous-public-transit-cc1df3c5-d8bf-46a5-9231-3c3623006749": {
+      "level": 8,
+      "explainer": "autonomous-public-transit",
+      "explainer_text": {
+        "headline": "Without a driver for each vehicle, a city can run smaller shuttles more often.",
+        "caption": "AI reads LiDAR, radar, cameras and GPS to steer, though service today is limited to pilots and early deployments in places such as campuses and airports."
+      },
+      "description": [
+        "Autonomous public transit involves self-driving buses and shuttles that navigate urban routes using AI and sensor arrays. This technology aims to create more efficient transit networks by integrating autonomous driving capabilities with traditional mass transportation. Vehicles use LiDAR, radar, cameras, and GPS, coupled with AI and machine learning, to operate in urban settings, either on dedicated corridors or in mixed traffic.",
+        "The primary driver for this technology is the high operational cost of human drivers in conventional transit systems. By reducing or eliminating driver requirements, cities can potentially extend service hours, increase frequency, and offer more flexible first-mile/last-mile solutions. It also addresses driver shortages and can improve service reliability. Right-sizing vehicles for demand and integrating electric powertrains further enhance efficiency and sustainability.",
+        "Pilot programs and limited commercial deployments are active in controlled environments like university campuses and airport terminals. Challenges remain in regulatory approval, public acceptance, and navigating complex, unpredictable mixed-traffic scenarios in full urban deployments. A gradual rollout is expected, starting with geofenced routes and expanding as technology and regulations mature."
+      ],
+      "history": [
+        {
+          "level": 6,
+          "reached_on": "1997-08",
+          "event": "NAHSC Demo '97 on the I-15 HOV lanes near San Diego showed fully automated buses working on a real roadway segment.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://staff.washington.edu/jbs/itrans/ahsdemo1.htm",
+            "title": "An Overview of Automated Highway Demonstration '97"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1999-02",
+          "event": "The Rivium ParkShuttle in Capelle aan den IJssel and Rotterdam began carrying daily passengers on a dedicated lane with automated driverless vehicles, run by Connexxion with FROG vehicles.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/ParkShuttle",
+            "title": "ParkShuttle"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2016-05",
+          "event": "Navya's Arma driverless shuttle was sold to and used by a customer: EDF replaced a diesel bus with an Arma at the Civaux nuclear plant, and the Arma was offered for sale.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://cleantechnica.com/2016/05/16/first-autonomous-electric-vehicle-hits-the-road/",
+            "title": "First Autonomous Electric Vehicle Hits The Road"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2018,
+          "statement": "Self-Driving Bus reaches widespread global use around 2030",
+          "verdict": null,
+          "about": {
+            "title": "Self-Driving Bus",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/envisioning-2071-2018-115"
+        }
+      ]
+    },
+    "tech:satellite-based-ai-bushfire-detection-2e115920-6554-4341-83ed-d73fa6630277": {
+      "level": 7,
+      "explainer": "satellite-based-ai-bushfire-detection",
+      "explainer_text": {
+        "headline": "AI on board the satellite reads thermal images in orbit and can identify a fire within a minute of ignition.",
+        "caption": "Earlier detection gives emergency crews a chance to act before a remote fire becomes uncontrollable."
+      },
+      "description": [
+        "Australia is deploying advanced satellite systems for bushfire detection, spurred by extreme fire events. The Kanyini satellite, developed with the University of South Australia, features onboard AI that processes thermal imagery in orbit, enabling fire identification within a minute of ignition. This contrasts with traditional methods that suffer hours of delay in remote areas. The Google-backed FireSat constellation, launched by Muon Space, also began detecting Australian wildfires in July 2025, providing real-time data on fire characteristics.",
+        "This rapid detection capability is critical for Australia's vast, sparsely populated landscapes where fires can escalate significantly before being noticed. By reducing detection latency from hours to minutes, these systems allow for faster emergency response, potentially preventing fires from becoming uncontrollable. The innovation is driven by Australia's unique bushfire challenges, creating technology with significant export potential to other fire-prone regions worldwide, including California and the Mediterranean.",
+        "The convergence of edge AI, advanced thermal sensing, and low Earth orbit satellite constellations positions this technology as a dual-use capability, applicable to both environmental monitoring and defense surveillance. While operational, the systems are still prototypes in a real-world context, with ongoing refinement expected."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1981",
+          "event": "Jeff Dozier published the bi-spectral sub-pixel method. It uses the 3.7 µm and 11 µm satellite channels to estimate the temperature and size of a hot source smaller than a pixel. This is the physical principle behind satellite fire hotspot detection.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.mdpi.com/2072-4292/5/9/4423",
+            "title": "VIIRS Nightfire: Satellite Pyrometry at Night"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2024-04-29",
+          "event": "UniSA-led team (Lu, Peters et al.) published in IEEE JSTARS a lightweight onboard AI smoke-detection model for the Kanyini HyperScout-2 CubeSat, tested by emulation on simulated bushfire imagery.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.eurekalert.org/news-releases/1047148",
+            "title": "Fighting fires from space in record time: how AI could prevent a repeat of Australia's devastating wildfires"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2024-06-10",
+          "event": "UniSA-led team built a hardware ground emulator of the Kanyini HS2 imager's onboard AI module (Raspberry Pi with Intel Neural Compute Stick 2) and ran the VIB_SD smoke-detection model on it.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.optica-opn.org/home/newsroom/2024/june/space-based_detection_of_wildfire_smoke/",
+            "title": "Space-based detection of wildfire smoke"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2026-06",
+          "event": "SmartSat CRC's SmokeScout onboard AI fire/smoke detection model was deployed on Loft Orbital's YAM-6 satellite for its first space mission; results were still pending.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.innovationplaces.sa.gov.au/news/from-invention-to-impact/",
+            "title": "From invention to impact: the game-changing technology spotting fires in minutes"
+          }
+        }
+      ]
+    },
+    "tech:biometric-digital-national-identity-systems-4454eab2-aab7-4073-b5ec-b0ffafc673a4": {
+      "level": 9,
+      "explainer": "biometric-digital-national-identity-systems",
+      "explainer_text": {
+        "headline": "A biometric enrolment becomes one national ID that many services can build on.",
+        "caption": "Nigeria's system passed 100 million enrolments by July 2026, while the linking of services to national IDs is still under way."
+      },
+      "description": [
+        "As of late 2026, Nigeria, Ghana, and Kenya are actively deploying national biometric identity systems. Nigeria's National Identification Number (NIN) system, managed by the NIMC, has surpassed 100 million enrollments as of July 2026. Ghana's national ID program, the Ghana Card, is a biometric system operational by December 2026. Kenya's Maisha Namba, which reportedly replaced the Huduma Namba, is also a key digital ID initiative, having been extended to children aged 7 to 17 in June 2026.",
+        "These national identity systems are establishing a foundational digital identity layer. This layer is crucial for enabling access to a range of essential services, including financial inclusion, government welfare programs, SIM card registration, and various other digital services. The significant enrollment figures, particularly in Nigeria, demonstrate the scale at which these foundational identity infrastructures are being built.",
+        "The adoption and expansion of these systems highlight a growing trend in public sector technology adoption for identity management. While enrollment numbers are substantial, the full integration and universal accessibility of all potential services remain ongoing processes. The systems in Nigeria, Ghana, and Kenya represent functional prototypes within their operational national environments."
+      ],
+      "history": [
+        {
+          "level": 7,
+          "reached_on": "1988",
+          "event": "Botswana inaugurated an automated fingerprint identification system (AFIS) for the Omang national ID cards to preclude duplicate registrations.",
+          "confidence": "low",
+          "source": {
+            "url": "https://apc.org/node/40247",
+            "title": "APC article on Botswana national ID (Omang)"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1998-07",
+          "event": "Botswana's New Omang national ID system with AFIS went live. Face Technologies won the contract, with Sagem AFIS software. Cards carried photo and thumbprint, and over 450,000 were completed by July 1999.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://itweb.co.za/article/botswana-id-cards-take-on-a-new-face/KBpdg7pPrW97LEew",
+            "title": "Botswana ID cards take on a new face"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2026-07",
+          "event": "Nigeria's NIMC reported more than 136 million Nigerians and legal residents enrolled in the National Identity Database. Ghana, Kenya, South Africa and Botswana also run biometric national IDs.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://idtechwire.com/nigeria-intensifies-national-digital-id-enrolment-under-new-nimc-act/",
+            "title": "Nigeria intensifies national digital ID enrolment under new NIMC act"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2022,
+          "statement": "Digital identity systems authenticate citizens and enable them to interact with their government and its private sector partners.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Digital Identity Programs",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-290"
+        },
+        {
+          "year": 2023,
+          "statement": "Digital identity systems authenticate citizens and enable them to interact with their government and its privatesector partners.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Digital Identity Programs",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-491"
+        }
+      ]
+    },
+    "tech:edge-ai-offline-assistants-8fb14b21-fb9e-488c-b760-5791ef25fd99": {
+      "level": 8,
+      "explainer": "edge-ai-offline-assistants",
+      "explainer_text": {
+        "headline": "A compressed model runs on the device itself, so a travel request never has to reach the cloud.",
+        "caption": "Translation, landmark recognition and route planning work without a network, and travel data stays on the device."
+      },
+      "description": [
+        "Edge AI offline assistants bring conversational, translation, summarization, and vision capabilities directly onto smartphones, laptops, vehicles, and industrial handhelds using neural processing units (NPUs) and 4-bit model quantization.",
+        "Driven by privacy demands, zero-latency responsiveness, and lower cloud inference bills, local assistants are now shipping across major mobile and desktop operating systems, though complex reasoning still falls back to larger cloud models."
+      ],
+      "history": [
+        {
+          "level": 4,
+          "reached_on": "2002-10",
+          "event": "CMU reported a sign translator with detection, recognition (92.4% on natural signs) and translation integrated in a PDA.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://publications.ri.cmu.edu/a-pda-based-sign-translator",
+            "title": "A PDA-based Sign Translator"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2010-12-16",
+          "event": "Quest Visual released Word Lens 1.0 on iOS: real-time camera text translation running on the phone with no network (English-Spanish), sold through $4.99 language packs.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.macrumors.com/2010/12/17/word-lens-offers-real-time-ios-language-translation",
+            "title": "Word Lens offers real-time iOS language translation"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2020,
+          "statement": "Our devices no longer need to talk to the cloud for us to benefit from the latest AI-driven features.",
+          "verdict": "hit",
+          "about": {
+            "title": "Tiny AI",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2020-008"
+        }
+      ]
+    },
+    "tech:demand-responsive-transit-drt-a4423a87-32b8-4d36-9a22-7f21844f69dd": {
+      "level": 8,
+      "explainer": "demand-responsive-transit-drt",
+      "explainer_text": {
+        "headline": "Live requests reshape the route, so a shared vehicle goes where riders are.",
+        "caption": "People heading in similar directions share a ride, even where scattered trips would mean awkward transfers on fixed routes."
+      },
+      "description": [
+        "Demand-Responsive Transit (DRT) provides flexible public transportation that dynamically adjusts routes and schedules based on real-time passenger requests. It merges the cost-effectiveness of traditional public transit with the convenience of on-demand services. DRT systems employ sophisticated algorithms to process user requests, track vehicle locations, and account for traffic conditions, enabling dynamic routing for shared vehicles. These vehicles adapt their paths in real-time to meet demand, picking up multiple passengers traveling in similar directions. Users typically book rides via mobile applications, receiving estimated pickup times and designated virtual stops.",
+        "For urban and regional mobility planning, DRT significantly enhances service frequency and expands coverage, making public transport a viable option in suburban, rural, and off-peak settings. It is particularly effective in areas with dispersed origins and destinations where fixed-route systems necessitate inconvenient transfers. Furthermore, DRT systems generate granular data on travel patterns, offering valuable insights for infrastructure investment and service optimization.",
+        "As of mid-2026, numerous cities have transitioned DRT services from pilot phases to full operational status. These deployments encompass a range of applications, from serving as feeder services in suburban areas to establishing comprehensive community-wide transit networks. The technology is now demonstrably operational in real-world conditions."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1971",
+          "event": "MIT Project CARS (Computer Aided Routing System) group reported scheduling algorithms for a dial-a-ride system, programmed and tested in simulation, under UMTA project MASS-MTD-6.",
+          "confidence": "low",
+          "source": {
+            "url": "https://find.library.upenn.edu/catalog/991173213503681",
+            "title": "Scheduling algorithms for a dial-a-ride system (USL TR 70-13)"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1973-10",
+          "event": "GO Transit launched its dial-a-bus service, first in Bay Ridges, Pickering. Riders phoned ahead and a minibus came to the door within a zone, six days a week until 1976.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.metrolinx.com/en/discover/dialing-back-in-time:-go%E2%80%99s%20--dial-a-bus-service",
+            "title": "Dialing back in time: GO's dial-a-bus service"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2017-11-08",
+          "event": "Arlington, Texas and West Sacramento selected Via by competitive procurement for a turnkey app-based on-demand transit service. Arlington's launched in 2017-12 and replaced a single bus route.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ridewithvia.com/news/via-tapped-to-launch-first-ever-on-demand-public-transit-system-as-alternative-to-bus-service-in-two-u-s-cities",
+            "title": "Via tapped to launch first-ever on-demand public transit system as alternative to bus service in two U.S. cities"
+          }
+        }
+      ]
+    },
     "tech:parametric-insurance-climate-risk-markets-4800ef92-6c41-47cd-9e0e-19d64ac69783": {
       "level": 8,
       "explainer": "parametric-insurance-climate-risk-markets",
@@ -6914,49 +6835,79 @@
         }
       ]
     },
-    "tech:edge-ai-offline-assistants-8fb14b21-fb9e-488c-b760-5791ef25fd99": {
-      "level": 8,
-      "explainer": "edge-ai-offline-assistants",
+    "tech:micromobility-29dda8e2-53c0-4b29-a21e-0e62d9add147": {
+      "level": 9,
+      "explainer": "micromobility",
       "explainer_text": {
-        "headline": "A compressed model runs on the device itself, so a travel request never has to reach the cloud.",
-        "caption": "Translation, landmark recognition and route planning work without a network, and travel data stays on the device."
+        "headline": "A small, light electric vehicle gets through crowded streets by bypassing the traffic.",
+        "caption": "It typically stays below 25 km/h, serving urban trips and last-mile delivery with less demand for parking."
       },
       "description": [
-        "Edge AI offline assistants bring conversational, translation, summarization, and vision capabilities directly onto smartphones, laptops, vehicles, and industrial handhelds using neural processing units (NPUs) and 4-bit model quantization.",
-        "Driven by privacy demands, zero-latency responsiveness, and lower cloud inference bills, local assistants are now shipping across major mobile and desktop operating systems, though complex reasoning still falls back to larger cloud models."
+        "Micromobility refers to compact, usually electrically assisted vehicles designed for short urban journeys, spanning docked and dockless shared e-scooters, e-bikes, and light electric cargo trikes. Connected fleet telematics and swappable batteries have turned micromobility into an established urban transit layer.",
+        "Cities deploy micromobility to cut short car trips, feed rail and bus corridors, and decarbonize urban parcel delivery. Adoption and safety rely heavily on dedicated street infrastructure, clear municipal permitting, and battery fire-safety standards."
       ],
       "history": [
         {
-          "level": 4,
-          "reached_on": "2002-10",
-          "event": "CMU reported a sign translator with detection, recognition (92.4% on natural signs) and translation integrated in a PDA.",
+          "level": 6,
+          "reached_on": "1881-04-19",
+          "event": "Gustave Trouvé tested an electric tricycle (Siemens motor, lead-acid batteries on a pedal tricycle) on rue Valois in central Paris.",
           "confidence": "medium",
           "source": {
-            "url": "https://publications.ri.cmu.edu/a-pda-based-sign-translator",
-            "title": "A PDA-based Sign Translator"
+            "url": "https://en.wikipedia.org/wiki/Gustave_Trouv%C3%A9",
+            "title": "Gustave Trouvé"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1965",
+          "event": "The Provo group released fifty white bicycles for free public use in Amsterdam, the first bike-sharing trial (most were taken within about a month).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Bicycle-sharing_system",
+            "title": "Bicycle-sharing system"
           }
         },
         {
           "level": 8,
-          "reached_on": "2010-12-16",
-          "event": "Quest Visual released Word Lens 1.0 on iOS: real-time camera text translation running on the phone with no network (English-Spanish), sold through $4.99 language packs.",
+          "reached_on": "1993-11-01",
+          "event": "Yamaha began selling the PAS power-assist bicycle in Kanagawa, Shizuoka and Hyogo prefectures, with national sales in April 1994.",
+          "confidence": "high",
+          "source": {
+            "url": "http://global.yamaha-motor.com/stories/history/stories/0035.html",
+            "title": "Yamaha Motor history: PAS"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2008",
+          "event": "Annual e-bike sales in China rose from 56,000 units in 1998 to over 21 million in 2008, from many manufacturers.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.macrumors.com/2010/12/17/word-lens-offers-real-time-ios-language-translation",
-            "title": "Word Lens offers real-time iOS language translation"
+            "url": "https://en.wikipedia.org/wiki/Electric_bicycle",
+            "title": "Electric bicycle"
           }
         }
       ],
       "forecasts": [
         {
-          "year": 2020,
-          "statement": "Our devices no longer need to talk to the cloud for us to benefit from the latest AI-driven features.",
-          "verdict": "hit",
+          "year": 2023,
+          "statement": "The pandemic saw public transit ridership plummet and accelerated the trend toward micromobility options like electric bicycles and scooters.",
+          "verdict": "persisted",
           "about": {
-            "title": "Tiny AI",
-            "relation": "narrower"
+            "title": "Micromobility",
+            "relation": "same"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2020-008"
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-642"
+        },
+        {
+          "year": 2024,
+          "statement": "Micromobility refers to compact personal transportation, like bicycles, skates, and scooters, and companies are making it easier for people to use these devices for greener daily commutes.",
+          "verdict": null,
+          "about": {
+            "title": "Micromobility",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-346"
         }
       ]
     }
