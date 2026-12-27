@@ -6857,52 +6857,6 @@
       ]
     },
     "tech:sensor-arrays-3f66b9eb-d084-40b0-9b0d-609925122946": {},
-    "tech:edge-ai-offline-assistants-8fb14b21-fb9e-488c-b760-5791ef25fd99": {
-      "level": 8,
-      "explainer": "edge-ai-offline-assistants",
-      "explainer_text": {
-        "headline": "A compressed model runs on the device itself, so a travel request never has to reach the cloud.",
-        "caption": "Translation, landmark recognition and route planning work without a network, and travel data stays on the device."
-      },
-      "description": [
-        "Edge AI offline assistants bring conversational, translation, summarization, and vision capabilities directly onto smartphones, laptops, vehicles, and industrial handhelds using neural processing units (NPUs) and 4-bit model quantization.",
-        "Driven by privacy demands, zero-latency responsiveness, and lower cloud inference bills, local assistants are now shipping across major mobile and desktop operating systems, though complex reasoning still falls back to larger cloud models."
-      ],
-      "history": [
-        {
-          "level": 4,
-          "reached_on": "2002-10",
-          "event": "CMU reported a sign translator with detection, recognition (92.4% on natural signs) and translation integrated in a PDA.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://publications.ri.cmu.edu/a-pda-based-sign-translator",
-            "title": "A PDA-based Sign Translator"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2010-12-16",
-          "event": "Quest Visual released Word Lens 1.0 on iOS: real-time camera text translation running on the phone with no network (English-Spanish), sold through $4.99 language packs.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.macrumors.com/2010/12/17/word-lens-offers-real-time-ios-language-translation",
-            "title": "Word Lens offers real-time iOS language translation"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2020,
-          "statement": "Our devices no longer need to talk to the cloud for us to benefit from the latest AI-driven features.",
-          "verdict": "hit",
-          "about": {
-            "title": "Tiny AI",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2020-008"
-        }
-      ]
-    },
     "tech:parametric-insurance-climate-risk-markets-4800ef92-6c41-47cd-9e0e-19d64ac69783": {
       "level": 8,
       "explainer": "parametric-insurance-climate-risk-markets",
@@ -6957,6 +6911,52 @@
             "relation": "same"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-585"
+        }
+      ]
+    },
+    "tech:edge-ai-offline-assistants-8fb14b21-fb9e-488c-b760-5791ef25fd99": {
+      "level": 8,
+      "explainer": "edge-ai-offline-assistants",
+      "explainer_text": {
+        "headline": "A compressed model runs on the device itself, so a travel request never has to reach the cloud.",
+        "caption": "Translation, landmark recognition and route planning work without a network, and travel data stays on the device."
+      },
+      "description": [
+        "Edge AI offline assistants bring conversational, translation, summarization, and vision capabilities directly onto smartphones, laptops, vehicles, and industrial handhelds using neural processing units (NPUs) and 4-bit model quantization.",
+        "Driven by privacy demands, zero-latency responsiveness, and lower cloud inference bills, local assistants are now shipping across major mobile and desktop operating systems, though complex reasoning still falls back to larger cloud models."
+      ],
+      "history": [
+        {
+          "level": 4,
+          "reached_on": "2002-10",
+          "event": "CMU reported a sign translator with detection, recognition (92.4% on natural signs) and translation integrated in a PDA.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://publications.ri.cmu.edu/a-pda-based-sign-translator",
+            "title": "A PDA-based Sign Translator"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2010-12-16",
+          "event": "Quest Visual released Word Lens 1.0 on iOS: real-time camera text translation running on the phone with no network (English-Spanish), sold through $4.99 language packs.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.macrumors.com/2010/12/17/word-lens-offers-real-time-ios-language-translation",
+            "title": "Word Lens offers real-time iOS language translation"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2020,
+          "statement": "Our devices no longer need to talk to the cloud for us to benefit from the latest AI-driven features.",
+          "verdict": "hit",
+          "about": {
+            "title": "Tiny AI",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2020-008"
         }
       ]
     }
