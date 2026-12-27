@@ -933,6 +933,19 @@
       ],
       "min_verified_signals": 1,
       "max_signal_age_days": 365,
+      "current_answer": "Kyoto anchors the 1.8x bus fare differential and Nijo Castle two-tier admission on municipal residency verified via IC/My Number cards rather than passport nationality, reinforced by Japan's shift toward digital visitor identity rails (Visit Japan Web / JESTA).",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-20261208-bus-dual-fare-approved",
+        "sig-20261209-bus-dual-fare-ratio",
+        "sig-20261002-nijo-castle-dual-pricing",
+        "sig-20261225-jesta-tax-free"
+      ],
+      "flip_conditions": [
+        "Japan's Ministry of Land, Infrastructure, Transport and Tourism (MLIT) rejects or delays Kyoto's residency-verified dual bus fare application",
+        "Legal or administrative challenges force Kyoto to replace residency verification with a universal base fare plus resident rebate"
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -945,6 +958,19 @@
       ],
       "min_verified_signals": 1,
       "max_signal_age_days": 730,
+      "current_answer": "Revenue collection is tracking on target because spring occupancy (81.6%) and ADR (¥26,017) absorbed the hike without demand loss, and FY2027 national JTA overtourism funds (¥184B) reinforce it—but visible resident relief still hinges on FY2027 transit and luggage execution.",
+      "confidence": "medium",
+      "supporting_signal_ids": [
+        "sig-20250305-tax-revenue-12b",
+        "sig-20260506-kyoto-march-hotels-us-top",
+        "sig-20260520-banyan-tree-luxury-packages",
+        "sig-20261225-jta-budget-184b"
+      ],
+      "flip_conditions": [
+        "FY2026 municipal audit reports accommodation tax receipts falling more than 15% below the ¥12.6B projection",
+        "Resident satisfaction surveys in FY2027 show measurable declines in bus boarding wait times and Higashiyama crowd complaints"
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -957,6 +983,19 @@
       ],
       "min_verified_signals": 1,
       "max_signal_age_days": 1095,
+      "current_answer": "Spatial bans and zoning alone are not enough at 62M+ annual visits: search demand remains overwhelmingly concentrated on three iconic temples, requiring active facility-level minpaku inspections plus hands-free luggage hubs and evening dispersal to relieve machiya alleys.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-20260728-kyoto-62m-tourists",
+        "sig-20260916-kiyomizu-top-search",
+        "sig-20261015-minpaku-regulations",
+        "sig-20260416-mufg-sagawa-hands-free"
+      ],
+      "flip_conditions": [
+        "Kyoto enforces mandatory on-site staffing and license revocation across unlicensed machiya minpaku, cutting neighborhood noise complaints by >30%",
+        "Otsu and evening dispersal programs shift a measurable share of repeat visitors away from Higashiyama and Gion peak hours"
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -969,6 +1008,19 @@
       ],
       "min_verified_signals": 1,
       "max_signal_age_days": 1095,
+      "current_answer": "Vulnerability is rising on both fronts: nine Japanese shrines and temples burned in the first five months of 2026, while higher temperatures pushed Arashiyama foliage to late November—proving annual water-cannon drills must be paired with continuous IoT thermal detection and heat-adaptive scheduling.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-20260525-shrine-temple-fire-crisis",
+        "sig-20260908-arashiyama-late-foliage",
+        "sig-20250609-heatstroke-campaign",
+        "sig-20240124-kiyomizu-fire-drill"
+      ],
+      "flip_conditions": [
+        "Agency for Cultural Affairs (ACA) funds full IoT thermal-detection and automatic suppression retrofits across all 17 Kyoto UNESCO properties",
+        "A major fire or heatstroke fatality at a Kyoto UNESCO wooden site triggers emergency capacity closures"
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -981,91 +1033,332 @@
       ],
       "min_verified_signals": 1,
       "max_signal_age_days": 365,
+      "current_answer": "It is more than fully offset: Japan logged record October (3.91M) and November (3.62M) 2026 arrivals across 20 source markets, while US travelers took a 27.4% share of Kyoto foreign hotel nights and overtook China in inbound spend.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-20261216-jnto-nov-2026",
+        "sig-20261123-jnto-oct-2026-record",
+        "sig-20260721-q2-inbound-spend",
+        "sig-20260506-kyoto-march-hotels-us-top"
+      ],
+      "flip_conditions": [
+        "Sharp yen appreciation (>15% against USD/EUR) triggers a simultaneous pullback in US and European long-haul hotel nights in Kyoto",
+        "Kyoto's annual visitor count drops below 55 million in FY2026–2027 due to multi-market demand softening"
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     }
   ],
   "measures": [
     {
-      "metric": "kyoto_visitors",
-      "label": "2019",
-      "group": "Tourist visits to Kyoto City per year",
-      "value": 53.52,
+      "metric": "kyoto_spending",
+      "label": "2013",
+      "group": "Annual tourism spending in Kyoto City",
+      "value": 0.7002,
       "status": "actual",
-      "unit": "million visits",
-      "node_id": "ctx-kanko-kogai",
+      "unit": "trillion JPY",
+      "node_id": "kyoto-city",
+      "as_of": "2013-12-31",
+      "source": "https://www.apir.or.jp/uploads/inhouse/part02_chap03_sec02.pdf",
+      "visibility": "public"
+    },
+    {
+      "metric": "kyoto_spending",
+      "label": "2014",
+      "group": "Annual tourism spending in Kyoto City",
+      "value": 0.7626,
+      "status": "actual",
+      "unit": "trillion JPY",
+      "node_id": "kyoto-city",
+      "as_of": "2014-12-31",
+      "source": "https://www.apir.or.jp/uploads/inhouse/part02_chap03_sec02.pdf",
+      "visibility": "public"
+    },
+    {
+      "metric": "kyoto_spending",
+      "label": "2015",
+      "group": "Annual tourism spending in Kyoto City",
+      "value": 0.9704,
+      "status": "actual",
+      "unit": "trillion JPY",
+      "node_id": "kyoto-city",
+      "as_of": "2015-12-31",
+      "source": "https://www.apir.or.jp/uploads/inhouse/part02_chap03_sec02.pdf",
+      "visibility": "public"
+    },
+    {
+      "metric": "kyoto_spending",
+      "label": "2016",
+      "group": "Annual tourism spending in Kyoto City",
+      "value": 1.0862,
+      "status": "actual",
+      "unit": "trillion JPY",
+      "node_id": "kyoto-city",
+      "as_of": "2016-12-31",
+      "source": "https://www.apir.or.jp/uploads/inhouse/part02_chap03_sec02.pdf",
+      "visibility": "public"
+    },
+    {
+      "metric": "kyoto_spending",
+      "label": "2017",
+      "group": "Annual tourism spending in Kyoto City",
+      "value": 1.1268,
+      "status": "actual",
+      "unit": "trillion JPY",
+      "node_id": "kyoto-city",
+      "as_of": "2017-12-31",
+      "source": "https://www.apir.or.jp/uploads/inhouse/part02_chap03_sec02.pdf",
+      "visibility": "public"
+    },
+    {
+      "metric": "kyoto_spending",
+      "label": "2018",
+      "group": "Annual tourism spending in Kyoto City",
+      "value": 1.2367,
+      "status": "actual",
+      "unit": "trillion JPY",
+      "node_id": "kyoto-city",
+      "as_of": "2018-12-31",
+      "source": "https://www.apir.or.jp/uploads/inhouse/part02_chap03_sec02.pdf",
+      "visibility": "public"
+    },
+    {
+      "metric": "kyoto_spending",
+      "label": "2019",
+      "group": "Annual tourism spending in Kyoto City",
+      "value": 1.2348,
+      "status": "actual",
+      "unit": "trillion JPY",
+      "node_id": "kyoto-city",
       "as_of": "2019-12-31",
       "source": "https://www.globaltourismstatistics.com/kyoto",
       "visibility": "public"
     },
     {
-      "metric": "kyoto_visitors",
-      "label": "2020",
-      "group": "Tourist visits to Kyoto City per year",
-      "value": 21.59,
-      "status": "actual",
-      "unit": "million visits",
-      "node_id": "ctx-kanko-kogai",
-      "as_of": "2020-12-31",
-      "source": "https://www.globaltourismstatistics.com/kyoto",
-      "visibility": "public"
-    },
-    {
-      "metric": "kyoto_visitors",
-      "label": "2021",
-      "group": "Tourist visits to Kyoto City per year",
-      "value": 21.02,
-      "status": "actual",
-      "unit": "million visits",
-      "node_id": "ctx-kanko-kogai",
-      "as_of": "2021-12-31",
-      "source": "https://www.globaltourismstatistics.com/kyoto",
-      "visibility": "public"
-    },
-    {
-      "metric": "kyoto_visitors",
-      "label": "2022",
-      "group": "Tourist visits to Kyoto City per year",
-      "value": 43.61,
-      "status": "actual",
-      "unit": "million visits",
-      "node_id": "ctx-kanko-kogai",
-      "as_of": "2022-12-31",
-      "source": "https://www.globaltourismstatistics.com/kyoto",
-      "visibility": "public"
-    },
-    {
-      "metric": "kyoto_visitors",
-      "label": "2023",
-      "group": "Tourist visits to Kyoto City per year",
-      "value": 50.28,
-      "status": "actual",
-      "unit": "million visits",
-      "node_id": "ctx-kanko-kogai",
-      "as_of": "2023-12-31",
-      "source": "https://www.globaltourismstatistics.com/kyoto",
-      "visibility": "public"
-    },
-    {
-      "metric": "kyoto_visitors",
+      "metric": "kyoto_spending",
       "label": "2024",
-      "group": "Tourist visits to Kyoto City per year",
-      "value": 56.06,
+      "group": "Annual tourism spending in Kyoto City",
+      "value": 1.8839,
       "status": "actual",
-      "unit": "million visits",
-      "node_id": "ctx-kanko-kogai",
+      "unit": "trillion JPY",
+      "node_id": "kyoto-city",
       "as_of": "2024-12-31",
       "source": "https://www.globaltourismstatistics.com/kyoto",
       "visibility": "public"
     },
     {
-      "metric": "kyoto_visitors",
+      "metric": "kyoto_spending",
       "label": "2025",
-      "group": "Tourist visits to Kyoto City per year",
-      "value": 62.79,
+      "group": "Annual tourism spending in Kyoto City",
+      "value": 2.0474,
       "status": "actual",
-      "unit": "million visits",
-      "node_id": "ctx-kanko-kogai",
+      "unit": "trillion JPY",
+      "node_id": "kyoto-city",
       "as_of": "2025-12-31",
+      "source": "https://www.globaltourismstatistics.com/kyoto",
+      "visibility": "public"
+    },
+    {
+      "metric": "hotel_adr",
+      "label": "2019",
+      "group": "Average daily room rate (ADR) at major Kyoto hotels",
+      "value": 15610,
+      "status": "actual",
+      "unit": "JPY",
+      "node_id": "dmo-kyoto",
+      "as_of": "2019-12-31",
+      "source": "https://livingkyo.com/en/6095/",
+      "visibility": "public"
+    },
+    {
+      "metric": "hotel_adr",
+      "label": "2023",
+      "group": "Average daily room rate (ADR) at major Kyoto hotels",
+      "value": 17403,
+      "status": "actual",
+      "unit": "JPY",
+      "node_id": "dmo-kyoto",
+      "as_of": "2023-12-31",
+      "source": "https://livingkyo.com/en/6095/",
+      "visibility": "public"
+    },
+    {
+      "metric": "hotel_adr",
+      "label": "2024",
+      "group": "Average daily room rate (ADR) at major Kyoto hotels",
+      "value": 20195,
+      "status": "actual",
+      "unit": "JPY",
+      "node_id": "dmo-kyoto",
+      "as_of": "2024-12-31",
+      "source": "https://www.travelvoice.jp/english/the-average-daily-rate-of-hotels-in-kyoto-city-reached-record-high-20-195-yen-with-the-occupancy-rate-of-78-5-in-2024",
+      "visibility": "public"
+    },
+    {
+      "metric": "hotel_adr",
+      "label": "2025",
+      "group": "Average daily room rate (ADR) at major Kyoto hotels",
+      "value": 21286,
+      "status": "actual",
+      "unit": "JPY",
+      "node_id": "dmo-kyoto",
+      "as_of": "2025-12-31",
+      "source": "https://www.globaltourismstatistics.com/kyoto",
+      "visibility": "public"
+    },
+    {
+      "metric": "hotel_adr",
+      "label": "Mar 2026",
+      "group": "Average daily room rate (ADR) at major Kyoto hotels",
+      "value": 26017,
+      "status": "actual",
+      "unit": "JPY",
+      "node_id": "dmo-kyoto",
+      "as_of": "2026-03-31",
+      "source": "https://www.travelvoice.jp/english/u-s-had-the-top-share-of-international-visitor-s-nights-in-kyoto-city-in-march-2026",
+      "visibility": "public"
+    },
+    {
+      "metric": "accommodation_tax_revenue",
+      "label": "FY2018 actual (Oct–Mar)",
+      "group": "Kyoto municipal accommodation tax revenue",
+      "value": 1.54,
+      "status": "actual",
+      "unit": "billion JPY",
+      "node_id": "pol-accommodation-tax",
+      "as_of": "2019-03-31",
+      "source": "https://www.globaltourismstatistics.com/kyoto",
+      "visibility": "public"
+    },
+    {
+      "metric": "accommodation_tax_revenue",
+      "label": "FY2019 actual",
+      "group": "Kyoto municipal accommodation tax revenue",
+      "value": 4.2,
+      "status": "actual",
+      "unit": "billion JPY",
+      "node_id": "pol-accommodation-tax",
+      "as_of": "2020-03-31",
+      "source": "https://www.globaltourismstatistics.com/kyoto",
+      "visibility": "public"
+    },
+    {
+      "metric": "accommodation_tax_revenue",
+      "label": "FY2020 actual",
+      "group": "Kyoto municipal accommodation tax revenue",
+      "value": 1.29,
+      "status": "actual",
+      "unit": "billion JPY",
+      "node_id": "pol-accommodation-tax",
+      "as_of": "2021-03-31",
+      "source": "https://www.globaltourismstatistics.com/kyoto",
+      "visibility": "public"
+    },
+    {
+      "metric": "accommodation_tax_revenue",
+      "label": "FY2021 actual",
+      "group": "Kyoto municipal accommodation tax revenue",
+      "value": 1.63,
+      "status": "actual",
+      "unit": "billion JPY",
+      "node_id": "pol-accommodation-tax",
+      "as_of": "2022-03-31",
+      "source": "https://www.globaltourismstatistics.com/kyoto",
+      "visibility": "public"
+    },
+    {
+      "metric": "accommodation_tax_revenue",
+      "label": "FY2022 actual",
+      "group": "Kyoto municipal accommodation tax revenue",
+      "value": 3.05,
+      "status": "actual",
+      "unit": "billion JPY",
+      "node_id": "pol-accommodation-tax",
+      "as_of": "2023-03-31",
+      "source": "https://www.globaltourismstatistics.com/kyoto",
+      "visibility": "public"
+    },
+    {
+      "metric": "accommodation_tax_revenue",
+      "label": "FY2023 actual",
+      "group": "Kyoto municipal accommodation tax revenue",
+      "value": 5.2,
+      "status": "actual",
+      "unit": "billion JPY",
+      "node_id": "pol-accommodation-tax",
+      "as_of": "2024-03-31",
+      "source": "https://www.travelvoice.jp/english/kyoto-city-raises-accommodation-tax-to-10-000-yen-at-most-expecting-tax-revenue-of-12-6-billion-yen-a-year",
+      "visibility": "public"
+    },
+    {
+      "metric": "accommodation_tax_revenue",
+      "label": "Post-Mar 2026 target",
+      "group": "Kyoto municipal accommodation tax revenue",
+      "value": 12.6,
+      "status": "actual",
+      "unit": "billion JPY",
+      "node_id": "pol-accommodation-tax",
+      "as_of": "2026-03-01",
+      "source": "https://www.travelvoice.jp/english/kyoto-city-raises-accommodation-tax-to-10-000-yen-at-most-expecting-tax-revenue-of-12-6-billion-yen-a-year",
+      "visibility": "public"
+    },
+    {
+      "metric": "hotel_occupancy",
+      "label": "2014",
+      "group": "Room occupancy at major hotels in Kyoto City",
+      "value": 85.6,
+      "status": "actual",
+      "unit": "percent",
+      "node_id": "dmo-kyoto",
+      "as_of": "2014-12-31",
+      "source": "https://www.globaltourismstatistics.com/kyoto",
+      "visibility": "public"
+    },
+    {
+      "metric": "hotel_occupancy",
+      "label": "2015",
+      "group": "Room occupancy at major hotels in Kyoto City",
+      "value": 85.8,
+      "status": "actual",
+      "unit": "percent",
+      "node_id": "dmo-kyoto",
+      "as_of": "2015-12-31",
+      "source": "https://www.globaltourismstatistics.com/kyoto",
+      "visibility": "public"
+    },
+    {
+      "metric": "hotel_occupancy",
+      "label": "2016",
+      "group": "Room occupancy at major hotels in Kyoto City",
+      "value": 88.2,
+      "status": "actual",
+      "unit": "percent",
+      "node_id": "dmo-kyoto",
+      "as_of": "2016-12-31",
+      "source": "https://www.globaltourismstatistics.com/kyoto",
+      "visibility": "public"
+    },
+    {
+      "metric": "hotel_occupancy",
+      "label": "2017",
+      "group": "Room occupancy at major hotels in Kyoto City",
+      "value": 88,
+      "status": "actual",
+      "unit": "percent",
+      "node_id": "dmo-kyoto",
+      "as_of": "2017-12-31",
+      "source": "https://www.globaltourismstatistics.com/kyoto",
+      "visibility": "public"
+    },
+    {
+      "metric": "hotel_occupancy",
+      "label": "2018",
+      "group": "Room occupancy at major hotels in Kyoto City",
+      "value": 85.2,
+      "status": "actual",
+      "unit": "percent",
+      "node_id": "dmo-kyoto",
+      "as_of": "2018-12-31",
       "source": "https://www.globaltourismstatistics.com/kyoto",
       "visibility": "public"
     },
@@ -1154,123 +1447,399 @@
       "visibility": "public"
     },
     {
-      "metric": "hotel_adr",
-      "label": "2019",
-      "group": "Average daily room rate (ADR) at major Kyoto hotels",
-      "value": 15610,
+      "metric": "kyoto_visitors",
+      "label": "2010",
+      "group": "Tourist visits to Kyoto City per year",
+      "value": 49.55,
       "status": "actual",
-      "unit": "JPY",
-      "node_id": "dmo-kyoto",
-      "as_of": "2019-12-31",
-      "source": "https://livingkyo.com/en/6095/",
+      "unit": "million visits",
+      "node_id": "ctx-kanko-kogai",
+      "as_of": "2010-12-31",
+      "source": "https://www.kyokanko.or.jp/survey_list/",
       "visibility": "public"
     },
     {
-      "metric": "hotel_adr",
+      "metric": "kyoto_visitors",
+      "label": "2013",
+      "group": "Tourist visits to Kyoto City per year",
+      "value": 51.62,
+      "status": "actual",
+      "unit": "million visits",
+      "node_id": "ctx-kanko-kogai",
+      "as_of": "2013-12-31",
+      "source": "https://www.kyokanko.or.jp/survey_list/",
+      "visibility": "public"
+    },
+    {
+      "metric": "kyoto_visitors",
+      "label": "2014",
+      "group": "Tourist visits to Kyoto City per year",
+      "value": 55.64,
+      "status": "actual",
+      "unit": "million visits",
+      "node_id": "ctx-kanko-kogai",
+      "as_of": "2014-12-31",
+      "source": "https://www.kyokanko.or.jp/survey_list/",
+      "visibility": "public"
+    },
+    {
+      "metric": "kyoto_visitors",
+      "label": "2015",
+      "group": "Tourist visits to Kyoto City per year",
+      "value": 56.84,
+      "status": "actual",
+      "unit": "million visits",
+      "node_id": "ctx-kanko-kogai",
+      "as_of": "2015-12-31",
+      "source": "https://www.globaltourismstatistics.com/kyoto",
+      "visibility": "public"
+    },
+    {
+      "metric": "kyoto_visitors",
+      "label": "2016",
+      "group": "Tourist visits to Kyoto City per year",
+      "value": 55.22,
+      "status": "actual",
+      "unit": "million visits",
+      "node_id": "ctx-kanko-kogai",
+      "as_of": "2016-12-31",
+      "source": "https://www.globaltourismstatistics.com/kyoto",
+      "visibility": "public"
+    },
+    {
+      "metric": "kyoto_visitors",
+      "label": "2017",
+      "group": "Tourist visits to Kyoto City per year",
+      "value": 53.62,
+      "status": "actual",
+      "unit": "million visits",
+      "node_id": "ctx-kanko-kogai",
+      "as_of": "2017-12-31",
+      "source": "https://www.globaltourismstatistics.com/kyoto",
+      "visibility": "public"
+    },
+    {
+      "metric": "kyoto_visitors",
+      "label": "2018",
+      "group": "Tourist visits to Kyoto City per year",
+      "value": 52.75,
+      "status": "actual",
+      "unit": "million visits",
+      "node_id": "ctx-kanko-kogai",
+      "as_of": "2018-12-31",
+      "source": "https://www.globaltourismstatistics.com/kyoto",
+      "visibility": "public"
+    },
+    {
+      "metric": "kyoto_visitors",
+      "label": "2019",
+      "group": "Tourist visits to Kyoto City per year",
+      "value": 53.52,
+      "status": "actual",
+      "unit": "million visits",
+      "node_id": "ctx-kanko-kogai",
+      "as_of": "2019-12-31",
+      "source": "https://www.globaltourismstatistics.com/kyoto",
+      "visibility": "public"
+    },
+    {
+      "metric": "kyoto_visitors",
+      "label": "2020",
+      "group": "Tourist visits to Kyoto City per year",
+      "value": 21.59,
+      "status": "actual",
+      "unit": "million visits",
+      "node_id": "ctx-kanko-kogai",
+      "as_of": "2020-12-31",
+      "source": "https://www.globaltourismstatistics.com/kyoto",
+      "visibility": "public"
+    },
+    {
+      "metric": "kyoto_visitors",
+      "label": "2021",
+      "group": "Tourist visits to Kyoto City per year",
+      "value": 21.02,
+      "status": "actual",
+      "unit": "million visits",
+      "node_id": "ctx-kanko-kogai",
+      "as_of": "2021-12-31",
+      "source": "https://www.globaltourismstatistics.com/kyoto",
+      "visibility": "public"
+    },
+    {
+      "metric": "kyoto_visitors",
+      "label": "2022",
+      "group": "Tourist visits to Kyoto City per year",
+      "value": 43.61,
+      "status": "actual",
+      "unit": "million visits",
+      "node_id": "ctx-kanko-kogai",
+      "as_of": "2022-12-31",
+      "source": "https://www.globaltourismstatistics.com/kyoto",
+      "visibility": "public"
+    },
+    {
+      "metric": "kyoto_visitors",
       "label": "2023",
-      "group": "Average daily room rate (ADR) at major Kyoto hotels",
-      "value": 17403,
+      "group": "Tourist visits to Kyoto City per year",
+      "value": 50.28,
       "status": "actual",
-      "unit": "JPY",
-      "node_id": "dmo-kyoto",
+      "unit": "million visits",
+      "node_id": "ctx-kanko-kogai",
       "as_of": "2023-12-31",
-      "source": "https://livingkyo.com/en/6095/",
+      "source": "https://www.globaltourismstatistics.com/kyoto",
       "visibility": "public"
     },
     {
-      "metric": "hotel_adr",
+      "metric": "kyoto_visitors",
       "label": "2024",
-      "group": "Average daily room rate (ADR) at major Kyoto hotels",
-      "value": 20195,
+      "group": "Tourist visits to Kyoto City per year",
+      "value": 56.06,
       "status": "actual",
-      "unit": "JPY",
-      "node_id": "dmo-kyoto",
+      "unit": "million visits",
+      "node_id": "ctx-kanko-kogai",
       "as_of": "2024-12-31",
-      "source": "https://www.travelvoice.jp/english/the-average-daily-rate-of-hotels-in-kyoto-city-reached-record-high-20-195-yen-with-the-occupancy-rate-of-78-5-in-2024",
+      "source": "https://www.globaltourismstatistics.com/kyoto",
       "visibility": "public"
     },
     {
-      "metric": "hotel_adr",
+      "metric": "kyoto_visitors",
       "label": "2025",
-      "group": "Average daily room rate (ADR) at major Kyoto hotels",
-      "value": 21286,
+      "group": "Tourist visits to Kyoto City per year",
+      "value": 62.79,
       "status": "actual",
-      "unit": "JPY",
-      "node_id": "dmo-kyoto",
+      "unit": "million visits",
+      "node_id": "ctx-kanko-kogai",
       "as_of": "2025-12-31",
       "source": "https://www.globaltourismstatistics.com/kyoto",
       "visibility": "public"
     },
     {
-      "metric": "hotel_adr",
-      "label": "Mar 2026",
-      "group": "Average daily room rate (ADR) at major Kyoto hotels",
-      "value": 26017,
+      "metric": "annual_overnight_stays",
+      "label": "2016",
+      "group": "Annual overnight stays in Kyoto City",
+      "value": 21.5,
       "status": "actual",
-      "unit": "JPY",
-      "node_id": "dmo-kyoto",
-      "as_of": "2026-03-31",
-      "source": "https://www.travelvoice.jp/english/u-s-had-the-top-share-of-international-visitor-s-nights-in-kyoto-city-in-march-2026",
+      "unit": "million nights",
+      "node_id": "kyoto-city",
+      "as_of": "2016-12-31",
+      "source": "https://www.kyokanko.or.jp/survey_list/",
       "visibility": "public"
     },
     {
-      "metric": "kyoto_spending",
-      "label": "2019",
-      "group": "Annual tourism spending in Kyoto City",
-      "value": 1.2348,
+      "metric": "annual_overnight_stays",
+      "label": "2017",
+      "group": "Annual overnight stays in Kyoto City",
+      "value": 24.44,
       "status": "actual",
-      "unit": "trillion JPY",
+      "unit": "million nights",
+      "node_id": "kyoto-city",
+      "as_of": "2017-12-31",
+      "source": "https://www.kyokanko.or.jp/survey_list/",
+      "visibility": "public"
+    },
+    {
+      "metric": "annual_overnight_stays",
+      "label": "2018",
+      "group": "Annual overnight stays in Kyoto City",
+      "value": 25.44,
+      "status": "actual",
+      "unit": "million nights",
+      "node_id": "kyoto-city",
+      "as_of": "2018-12-31",
+      "source": "https://www.kyokanko.or.jp/survey_list/",
+      "visibility": "public"
+    },
+    {
+      "metric": "annual_overnight_stays",
+      "label": "2019",
+      "group": "Annual overnight stays in Kyoto City",
+      "value": 21.25,
+      "status": "actual",
+      "unit": "million nights",
       "node_id": "kyoto-city",
       "as_of": "2019-12-31",
-      "source": "https://www.globaltourismstatistics.com/kyoto",
+      "source": "https://www.kyokanko.or.jp/survey_list/",
       "visibility": "public"
     },
     {
-      "metric": "kyoto_spending",
-      "label": "2024",
-      "group": "Annual tourism spending in Kyoto City",
-      "value": 1.8839,
+      "metric": "annual_overnight_stays",
+      "label": "2022",
+      "group": "Annual overnight stays in Kyoto City",
+      "value": 13.8,
       "status": "actual",
-      "unit": "trillion JPY",
+      "unit": "million nights",
+      "node_id": "kyoto-city",
+      "as_of": "2022-12-31",
+      "source": "https://www.kyokanko.or.jp/survey_list/",
+      "visibility": "public"
+    },
+    {
+      "metric": "annual_overnight_stays",
+      "label": "2023",
+      "group": "Annual overnight stays in Kyoto City",
+      "value": 23.75,
+      "status": "actual",
+      "unit": "million nights",
+      "node_id": "kyoto-city",
+      "as_of": "2023-12-31",
+      "source": "https://www.kyokanko.or.jp/survey_list/",
+      "visibility": "public"
+    },
+    {
+      "metric": "annual_overnight_stays",
+      "label": "2024",
+      "group": "Annual overnight stays in Kyoto City",
+      "value": 27.55,
+      "status": "actual",
+      "unit": "million nights",
       "node_id": "kyoto-city",
       "as_of": "2024-12-31",
-      "source": "https://www.globaltourismstatistics.com/kyoto",
+      "source": "https://www.city.kyoto.lg.jp/sankan/cmsfiles/contents/0000354/354591/honsatsu.pdf",
       "visibility": "public"
     },
     {
-      "metric": "kyoto_spending",
+      "metric": "annual_overnight_stays",
       "label": "2025",
-      "group": "Annual tourism spending in Kyoto City",
-      "value": 2.0474,
+      "group": "Annual overnight stays in Kyoto City",
+      "value": 29.83,
       "status": "actual",
-      "unit": "trillion JPY",
+      "unit": "million nights",
       "node_id": "kyoto-city",
       "as_of": "2025-12-31",
-      "source": "https://www.globaltourismstatistics.com/kyoto",
+      "source": "https://www.city.kyoto.lg.jp/sankan/cmsfiles/contents/0000354/354591/honsatsu.pdf",
       "visibility": "public"
     },
     {
-      "metric": "accommodation_tax_revenue",
-      "label": "FY2023 actual",
-      "group": "Kyoto municipal accommodation tax revenue",
-      "value": 5.2,
+      "metric": "population",
+      "label": "2015",
+      "group": "Kyoto City official resident population",
+      "value": 1475183,
       "status": "actual",
-      "unit": "billion JPY",
-      "node_id": "pol-accommodation-tax",
-      "as_of": "2024-03-31",
-      "source": "https://www.travelvoice.jp/english/kyoto-city-raises-accommodation-tax-to-10-000-yen-at-most-expecting-tax-revenue-of-12-6-billion-yen-a-year",
+      "unit": "residents",
+      "node_id": "kyoto-residents",
+      "as_of": "2015-12-31",
+      "source": "https://data.city.kyoto.lg.jp/dataset/00118",
       "visibility": "public"
     },
     {
-      "metric": "accommodation_tax_revenue",
-      "label": "Post-Mar 2026 target",
-      "group": "Kyoto municipal accommodation tax revenue",
-      "value": 12.6,
+      "metric": "population",
+      "label": "2016",
+      "group": "Kyoto City official resident population",
+      "value": 1474735,
       "status": "actual",
-      "unit": "billion JPY",
-      "node_id": "pol-accommodation-tax",
-      "as_of": "2026-03-01",
-      "source": "https://www.travelvoice.jp/english/kyoto-city-raises-accommodation-tax-to-10-000-yen-at-most-expecting-tax-revenue-of-12-6-billion-yen-a-year",
+      "unit": "residents",
+      "node_id": "kyoto-residents",
+      "as_of": "2016-12-31",
+      "source": "https://data.city.kyoto.lg.jp/dataset/00118",
+      "visibility": "public"
+    },
+    {
+      "metric": "population",
+      "label": "2017",
+      "group": "Kyoto City official resident population",
+      "value": 1472027,
+      "status": "actual",
+      "unit": "residents",
+      "node_id": "kyoto-residents",
+      "as_of": "2017-12-31",
+      "source": "https://data.city.kyoto.lg.jp/dataset/00118",
+      "visibility": "public"
+    },
+    {
+      "metric": "population",
+      "label": "2018",
+      "group": "Kyoto City official resident population",
+      "value": 1468980,
+      "status": "actual",
+      "unit": "residents",
+      "node_id": "kyoto-residents",
+      "as_of": "2018-12-31",
+      "source": "https://data.city.kyoto.lg.jp/dataset/00118",
+      "visibility": "public"
+    },
+    {
+      "metric": "population",
+      "label": "2019",
+      "group": "Kyoto City official resident population",
+      "value": 1466264,
+      "status": "actual",
+      "unit": "residents",
+      "node_id": "kyoto-residents",
+      "as_of": "2019-12-31",
+      "source": "https://data.city.kyoto.lg.jp/dataset/00118",
+      "visibility": "public"
+    },
+    {
+      "metric": "population",
+      "label": "2020",
+      "group": "Kyoto City official resident population",
+      "value": 1463723,
+      "status": "actual",
+      "unit": "residents",
+      "node_id": "kyoto-residents",
+      "as_of": "2020-12-31",
+      "source": "https://data.city.kyoto.lg.jp/dataset/00118",
+      "visibility": "public"
+    },
+    {
+      "metric": "population",
+      "label": "2021",
+      "group": "Kyoto City official resident population",
+      "value": 1453956,
+      "status": "actual",
+      "unit": "residents",
+      "node_id": "kyoto-residents",
+      "as_of": "2021-12-31",
+      "source": "https://data.city.kyoto.lg.jp/dataset/00118",
+      "visibility": "public"
+    },
+    {
+      "metric": "population",
+      "label": "2022",
+      "group": "Kyoto City official resident population",
+      "value": 1448964,
+      "status": "actual",
+      "unit": "residents",
+      "node_id": "kyoto-residents",
+      "as_of": "2022-12-31",
+      "source": "https://data.city.kyoto.lg.jp/dataset/00118",
+      "visibility": "public"
+    },
+    {
+      "metric": "population",
+      "label": "2023",
+      "group": "Kyoto City official resident population",
+      "value": 1443486,
+      "status": "actual",
+      "unit": "residents",
+      "node_id": "kyoto-residents",
+      "as_of": "2023-12-31",
+      "source": "https://data.city.kyoto.lg.jp/dataset/00118",
+      "visibility": "public"
+    },
+    {
+      "metric": "population",
+      "label": "2024",
+      "group": "Kyoto City official resident population",
+      "value": 1437377,
+      "status": "actual",
+      "unit": "residents",
+      "node_id": "kyoto-residents",
+      "as_of": "2024-12-31",
+      "source": "https://data.city.kyoto.lg.jp/dataset/00118",
+      "visibility": "public"
+    },
+    {
+      "metric": "population",
+      "label": "2025",
+      "group": "Kyoto City official resident population",
+      "value": 1431713,
+      "status": "actual",
+      "unit": "residents",
+      "node_id": "kyoto-residents",
+      "as_of": "2025-12-31",
+      "source": "https://data.city.kyoto.lg.jp/dataset/00118",
       "visibility": "public"
     }
   ],
@@ -3040,7 +3609,7 @@
       "added_at": "2026-12-26"
     }
   ],
-  "built_at": "2026-12-25T23:31:55.097Z",
+  "built_at": "2026-12-26T19:21:02.460Z",
   "implications": [
     {
       "id": "imp-sig-20240124-kiyomizu-fire-drill",
@@ -3318,6 +3887,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Extends dual pricing from transit into UNESCO heritage sites, raising dedicated restoration revenue while testing price elasticity of demand.",
+      "belief_delta": "Previously assumed residency-based dual pricing would be confined to municipal buses; extending two-tier admission to UNESCO-listed Nijo Castle creates a dedicated heritage restoration revenue stream.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3332,6 +3902,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Extending Nijo Castle operations into ticketed evening art exhibitions shifts visitor load out of congested midday hours while generating incremental heritage conservation revenue.",
+      "belief_delta": "Previously assumed heritage site revenue and crowd relief were strictly daytime levers; ticketed evening digital illuminations prove time-dispersal can monetize off-peak hours.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3346,6 +3917,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Reinforces that zoning alone is insufficient without active facility-level inspections and on-site management in historic machiya neighborhoods.",
+      "belief_delta": "Previously assumed residential zoning restrictions alone could contain short-term rental nuisance; JTB research shows active facility inspections are essential in machiya wards.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3359,6 +3931,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "With lodging taking 35.2% of inbound expenditure and long-haul European and North American spenders leading per-capita outlays, Kyoto's top lodging tax tiers remain resilient.",
+      "belief_delta": "Previously assumed higher lodging taxes might compress hotel pricing power; rising Q3 inbound spend led by Western long-haul markets confirms top-tier yield resilience.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3373,6 +3946,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Lowering language barriers on scheduled sightseeing buses helps shift foreign visitors off municipal commuter routes while offsetting Kyoto's licensed-guide shortage.",
+      "belief_delta": "Previously assumed foreign tourists would remain stuck on crowded municipal commuter buses due to language friction; 76-language AI translation makes dedicated sightseeing routes viable at scale.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3387,6 +3961,7 @@
       ],
       "direction": "threat",
       "impact_summary": "With 20 source markets hitting October records as foliage season starts, Kyoto's core corridors experience sustained peak crowding despite the sharp drop in Chinese tour groups.",
+      "belief_delta": "Previously assumed autumn crowding depended heavily on Chinese group itineraries; 20 source markets hitting October records confirm structural Golden Route saturation.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3402,6 +3977,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Marks a national precedent in Japanese public transit governance; pending national government clearance, implementation begins in FY2027.",
+      "belief_delta": "Previously assumed dual bus fares were politically infeasible in Japanese public transit; Kyoto City Assembly approval sets a national precedent targeting FY2027 rollout.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3416,6 +3992,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Establishes a concrete 1.8x price differential tied to residency verification via IC/My Number cards rather than nationality.",
+      "belief_delta": "Previously assumed dual transit pricing risked nationality-discrimination pushback; fixing a 1.8x ratio anchored on IC/My Number residency verification establishes a defensible municipal template.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3430,6 +4007,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "As Japan institutionalizes long-term overtourism governance, Kyoto faces heightened scrutiny to prove dual fares and lodging taxes measurably improve resident livability.",
+      "belief_delta": "Previously assumed overtourism interventions were temporary post-reopening patches; Japan's 2027 shift institutionalizes permanent resident-first governance with measurable livability expectations.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3444,6 +4022,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Confirms Kyoto cannot rely on a single-market slowdown to relieve Golden Route congestion; multi-market demand remains at record autumn levels.",
+      "belief_delta": "Previously assumed a sharp fall in Chinese tour groups would naturally decompress Kyoto's autumn peak; record 3.62M November arrivals prove multi-market demand fills every gap.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3458,6 +4037,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Consolidating inbound verification onto Visit Japan Web and JESTA reinforces digital identity rails that complement Kyoto's My Number-linked dual-pricing architecture.",
+      "belief_delta": "Previously assumed Kyoto's dual-pricing identity verification would be a purely municipal technical burden; national Visit Japan Web and JESTA rails align inbound digital ID infrastructure.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -3472,6 +4052,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "With ¥176 billion in departure-tax funds earmarked for overtourism and regional transport in FY2027, Kyoto gains national fiscal backing alongside its local lodging tax.",
+      "belief_delta": "Previously assumed Kyoto had to finance overtourism relief primarily through its local lodging tax; a record ¥184B FY2027 JTA draft budget adds major national departure-tax co-funding.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3484,7 +4065,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:japan-kyoto",
-    "checked_at": "2026-12-25T23:31:55.023Z",
+    "checked_at": "2026-12-26T19:21:02.391Z",
     "gaps": [
       {
         "kind": "unlinked_challenge",
@@ -3573,14 +4154,8 @@
       {
         "kind": "stale_measure",
         "severity": "medium",
-        "entity_id": "kyoto_visitors",
-        "message": "Measure '2025' (kyoto_visitors) is stale (> 14 days since 2025-12-31)."
-      },
-      {
-        "kind": "stale_measure",
-        "severity": "medium",
-        "entity_id": "hotel_occupancy",
-        "message": "Measure '2025' (hotel_occupancy) is stale (> 14 days since 2025-12-31)."
+        "entity_id": "kyoto_spending",
+        "message": "Measure '2025' (kyoto_spending) is stale (> 14 days since 2025-12-31)."
       },
       {
         "kind": "stale_measure",
@@ -3591,14 +4166,32 @@
       {
         "kind": "stale_measure",
         "severity": "medium",
-        "entity_id": "kyoto_spending",
-        "message": "Measure '2025' (kyoto_spending) is stale (> 14 days since 2025-12-31)."
+        "entity_id": "accommodation_tax_revenue",
+        "message": "Measure 'Post-Mar 2026 target' (accommodation_tax_revenue) is stale (> 14 days since 2026-03-01)."
       },
       {
         "kind": "stale_measure",
         "severity": "medium",
-        "entity_id": "accommodation_tax_revenue",
-        "message": "Measure 'Post-Mar 2026 target' (accommodation_tax_revenue) is stale (> 14 days since 2026-03-01)."
+        "entity_id": "hotel_occupancy",
+        "message": "Measure '2025' (hotel_occupancy) is stale (> 14 days since 2025-12-31)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "kyoto_visitors",
+        "message": "Measure '2025' (kyoto_visitors) is stale (> 14 days since 2025-12-31)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "annual_overnight_stays",
+        "message": "Measure '2025' (annual_overnight_stays) is stale (> 14 days since 2025-12-31)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "population",
+        "message": "Measure '2025' (population) is stale (> 14 days since 2025-12-31)."
       }
     ]
   },
@@ -3607,6 +4200,44 @@
     "issues": []
   },
   "edition": "public",
+  "compare_family": "Places with limits",
+  "compare_peers": [
+    {
+      "slug": "jordan-petra",
+      "name": "Petra Region",
+      "country": "Jordan",
+      "href": "/compare/japan-kyoto/jordan-petra",
+      "brief_href": "/compare/japan-kyoto/jordan-petra/brief"
+    },
+    {
+      "slug": "italy-venice",
+      "name": "City of Venice & Venetian Lagoon",
+      "country": "Italy",
+      "href": "/compare/japan-kyoto/italy-venice",
+      "brief_href": "/compare/japan-kyoto/italy-venice/brief"
+    },
+    {
+      "slug": "spain-barcelona",
+      "name": "City of Barcelona",
+      "country": "Spain",
+      "href": "/compare/japan-kyoto/spain-barcelona",
+      "brief_href": "/compare/japan-kyoto/spain-barcelona/brief"
+    },
+    {
+      "slug": "saudi-red-sea",
+      "name": "Red Sea Global: The Red Sea and AMAALA",
+      "country": "Saudi Arabia",
+      "href": "/compare/japan-kyoto/saudi-red-sea",
+      "brief_href": "/compare/japan-kyoto/saudi-red-sea/brief"
+    },
+    {
+      "slug": "peru-machu-picchu",
+      "name": "Historic Sanctuary of Machu Picchu",
+      "country": "Peru",
+      "href": "/compare/japan-kyoto/peru-machu-picchu",
+      "brief_href": "/compare/japan-kyoto/peru-machu-picchu/brief"
+    }
+  ],
   "research": {
     "tech:tourism-risk-intelligence-platforms-cbeb3713-fbba-4ef5-9cad-8ffb5cf8646f": {
       "level": 8,
@@ -4235,6 +4866,18 @@
             "url": "https://cleantechnica.com/2016/05/16/first-autonomous-electric-vehicle-hits-the-road/",
             "title": "First Autonomous Electric Vehicle Hits The Road"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2018,
+          "statement": "Self-Driving Bus reaches widespread global use around 2030",
+          "verdict": null,
+          "about": {
+            "title": "Self-Driving Bus",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/envisioning-2071-2018-115"
         }
       ]
     },
@@ -4913,6 +5556,18 @@
             "title": "New MIT web site encourages neighborliness"
           }
         }
+      ],
+      "forecasts": [
+        {
+          "year": 2022,
+          "statement": "What are the next generation of tools and platforms that are built to serve consumers, community builders, and creators in the post-Covid, hybrid world?",
+          "verdict": "faded",
+          "about": {
+            "title": "Online third places (community platforms)",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/a16z-big-ideas-2023-004"
+        }
       ]
     },
     "tech:construction-digital-twins-327e53a3-4a61-41c6-b637-9b1a4f444863": {
@@ -5034,6 +5689,28 @@
             "url": "https://techcrunch.com/2025/05/20/google-meet-is-getting-real-time-speech-translation",
             "title": "Google Meet is getting real-time speech translation"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 1999,
+          "statement": "Listening machines can also translate what is being said into another language in real time, so they are commonly used by hearing people as well.",
+          "verdict": "partial",
+          "about": {
+            "title": "Real-time language translation",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/kurzweil-1999-055"
+        },
+        {
+          "year": 2005,
+          "statement": "We’ll have real-time translation of foreign languages, essentially subtitles on the world.",
+          "verdict": "partial",
+          "about": {
+            "title": "Real-time translation",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/kurzweil-2005-008"
         }
       ]
     },
@@ -5254,6 +5931,108 @@
             "title": "New AI technology for major events"
           }
         }
+      ],
+      "forecasts": [
+        {
+          "year": 2013,
+          "statement": "Affective Computing: phase not stated, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Affective Computing",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2013-010"
+        },
+        {
+          "year": 2014,
+          "statement": "Affective Computing: phase not stated, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Affective Computing",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2014-014"
+        },
+        {
+          "year": 2015,
+          "statement": "Affective Computing: phase not stated, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Affective Computing",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2015-012"
+        },
+        {
+          "year": 2016,
+          "statement": "Affective Computing: innovation trigger, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Affective Computing",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2016-017"
+        },
+        {
+          "year": 2019,
+          "statement": "Emotion AI: innovation trigger, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Affective Computing",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2019-012"
+        },
+        {
+          "year": 2020,
+          "statement": "In the coming months, more companies will ramp up their responses to a growing yet largely unmet demand for technology to better understand humans and to respond to us more appropriately.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Affective Computing",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2020-004"
+        },
+        {
+          "year": 2020,
+          "statement": "Affective computing is an interdisciplinary field spanning computer science, psychology, neurobiology and cognitive science.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Affective Computing",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-098"
+        },
+        {
+          "year": 2021,
+          "statement": "Affective computing is an interdisciplinary field spanning computer science, psychology, neurobiology, and cognitive science, and it intersects directly with AI.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Affective Computing",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-109"
+        },
+        {
+          "year": 2022,
+          "statement": "During the next decade, affective computing will continue to morph and grow as innovators train machines, through next-generation deep learning techniques, to both recognize and emulate human traits",
+          "verdict": "faded",
+          "about": {
+            "title": "Affective Computing",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2022-008"
+        },
+        {
+          "year": 2022,
+          "statement": "Affective computing is an interdisciplinary field spanning computer science, psychology, neurobiology, and cognitive science, and it intersects directly with AI.",
+          "verdict": "faded",
+          "about": {
+            "title": "Affective Computing",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-115"
+        }
       ]
     },
     "tech:cultural-heritage-preservation-e2223d7b-d184-44de-9eca-9b3709ba2c53": {
@@ -5413,6 +6192,184 @@
             "url": "https://www.extension.arizona.edu/publication/guidance-soil-moisture-sensor-selection-market-analysis-and-decision-making-strategies",
             "title": "Guidance for Soil Moisture Sensor Selection: Market Analysis and Decision-Making Strategies"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2003,
+          "statement": "Low-power wireless sensor networks are spearheading what the future of computing is going to look like.",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2003-001"
+        },
+        {
+          "year": 2004,
+          "statement": "Mesh Networks — Sensor: trough, plateau in 5-10 years",
+          "verdict": "hit",
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2004-025"
+        },
+        {
+          "year": 2005,
+          "statement": "Mesh Network-Sensors: phase not stated, plateau in 2-5 years",
+          "verdict": "hit",
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2005-028"
+        },
+        {
+          "year": 2006,
+          "statement": "Mesh Networks; Sensors: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2006-028"
+        },
+        {
+          "year": 2007,
+          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2007-015"
+        },
+        {
+          "year": 2009,
+          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2009-019"
+        },
+        {
+          "year": 2010,
+          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2010-024"
+        },
+        {
+          "year": 2011,
+          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2011-030"
+        },
+        {
+          "year": 2012,
+          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2012-034"
+        },
+        {
+          "year": 2013,
+          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2013-032"
+        }
+      ]
+    },
+    "tech:micromobility-29dda8e2-53c0-4b29-a21e-0e62d9add147": {
+      "level": 9,
+      "explainer": "micromobility",
+      "explainer_text": {
+        "headline": "A small, light electric vehicle gets through crowded streets by bypassing the traffic.",
+        "caption": "It typically stays below 25 km/h, serving urban trips and last-mile delivery with less demand for parking."
+      },
+      "description": [
+        "Micromobility refers to compact, usually electrically assisted vehicles designed for short urban journeys, spanning docked and dockless shared e-scooters, e-bikes, and light electric cargo trikes. Connected fleet telematics and swappable batteries have turned micromobility into an established urban transit layer.",
+        "Cities deploy micromobility to cut short car trips, feed rail and bus corridors, and decarbonize urban parcel delivery. Adoption and safety rely heavily on dedicated street infrastructure, clear municipal permitting, and battery fire-safety standards."
+      ],
+      "history": [
+        {
+          "level": 6,
+          "reached_on": "1881-04-19",
+          "event": "Gustave Trouvé tested an electric tricycle (Siemens motor, lead-acid batteries on a pedal tricycle) on rue Valois in central Paris.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Gustave_Trouv%C3%A9",
+            "title": "Gustave Trouvé"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1965",
+          "event": "The Provo group released fifty white bicycles for free public use in Amsterdam, the first bike-sharing trial (most were taken within about a month).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Bicycle-sharing_system",
+            "title": "Bicycle-sharing system"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1993-11-01",
+          "event": "Yamaha began selling the PAS power-assist bicycle in Kanagawa, Shizuoka and Hyogo prefectures, with national sales in April 1994.",
+          "confidence": "high",
+          "source": {
+            "url": "http://global.yamaha-motor.com/stories/history/stories/0035.html",
+            "title": "Yamaha Motor history: PAS"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2008",
+          "event": "Annual e-bike sales in China rose from 56,000 units in 1998 to over 21 million in 2008, from many manufacturers.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Electric_bicycle",
+            "title": "Electric bicycle"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "The pandemic saw public transit ridership plummet and accelerated the trend toward micromobility options like electric bicycles and scooters.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Micromobility",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-642"
+        },
+        {
+          "year": 2024,
+          "statement": "Micromobility refers to compact personal transportation, like bicycles, skates, and scooters, and companies are making it easier for people to use these devices for greener daily commutes.",
+          "verdict": null,
+          "about": {
+            "title": "Micromobility",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-346"
         }
       ]
     },
@@ -5900,6 +6857,52 @@
       ]
     },
     "tech:sensor-arrays-3f66b9eb-d084-40b0-9b0d-609925122946": {},
+    "tech:edge-ai-offline-assistants-8fb14b21-fb9e-488c-b760-5791ef25fd99": {
+      "level": 8,
+      "explainer": "edge-ai-offline-assistants",
+      "explainer_text": {
+        "headline": "A compressed model runs on the device itself, so a travel request never has to reach the cloud.",
+        "caption": "Translation, landmark recognition and route planning work without a network, and travel data stays on the device."
+      },
+      "description": [
+        "Edge AI offline assistants bring conversational, translation, summarization, and vision capabilities directly onto smartphones, laptops, vehicles, and industrial handhelds using neural processing units (NPUs) and 4-bit model quantization.",
+        "Driven by privacy demands, zero-latency responsiveness, and lower cloud inference bills, local assistants are now shipping across major mobile and desktop operating systems, though complex reasoning still falls back to larger cloud models."
+      ],
+      "history": [
+        {
+          "level": 4,
+          "reached_on": "2002-10",
+          "event": "CMU reported a sign translator with detection, recognition (92.4% on natural signs) and translation integrated in a PDA.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://publications.ri.cmu.edu/a-pda-based-sign-translator",
+            "title": "A PDA-based Sign Translator"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2010-12-16",
+          "event": "Quest Visual released Word Lens 1.0 on iOS: real-time camera text translation running on the phone with no network (English-Spanish), sold through $4.99 language packs.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.macrumors.com/2010/12/17/word-lens-offers-real-time-ios-language-translation",
+            "title": "Word Lens offers real-time iOS language translation"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2020,
+          "statement": "Our devices no longer need to talk to the cloud for us to benefit from the latest AI-driven features.",
+          "verdict": "hit",
+          "about": {
+            "title": "Tiny AI",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2020-008"
+        }
+      ]
+    },
     "tech:parametric-insurance-climate-risk-markets-4800ef92-6c41-47cd-9e0e-19d64ac69783": {
       "level": 8,
       "explainer": "parametric-insurance-climate-risk-markets",
@@ -5954,130 +6957,6 @@
             "relation": "same"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-585"
-        }
-      ]
-    },
-    "tech:micromobility-29dda8e2-53c0-4b29-a21e-0e62d9add147": {
-      "level": 9,
-      "explainer": "micromobility",
-      "explainer_text": {
-        "headline": "A small, light electric vehicle gets through crowded streets by bypassing the traffic.",
-        "caption": "It typically stays below 25 km/h, serving urban trips and last-mile delivery with less demand for parking."
-      },
-      "description": [
-        "Small, lightweight vehicles, typically operating below 25 km/h, are reshaping urban transportation and logistics. This solution effectively tackles traffic congestion, pollution, and the growing demand for efficient, sustainable last-mile delivery in cities. As urban populations increase and traditional infrastructure strains, the need for adaptable, eco-friendly transit becomes crucial. Micromobility offers a viable answer by providing alternatives that integrate smoothly into the urban fabric, reducing reliance on cars and alleviating strain on public transportation.",
-        "Micromobility encompasses e-scooters, e-bikes, shared bicycles, and mini delivery trolleys, often electric-powered. Their agility allows them to navigate crowded urban environments, bypassing traffic. Digital platforms enhance user convenience and enable data collection for urban planning. As more people opt for these vehicles, cities can see reduced carbon emissions, lower noise pollution, and less demand for parking, supporting the development of 15-minute cities and more liveable urban spaces.",
-        "Furthermore, micromobility can democratise access to transportation, particularly in areas with limited public transit. By providing an affordable and flexible mode of travel, it helps bridge socioeconomic gaps. As cities evolve, micromobility will play a role in shaping more resilient and adaptable urban environments."
-      ],
-      "history": [
-        {
-          "level": 6,
-          "reached_on": "1881-04-19",
-          "event": "Gustave Trouvé tested an electric tricycle (Siemens motor, lead-acid batteries on a pedal tricycle) on rue Valois in central Paris.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Gustave_Trouv%C3%A9",
-            "title": "Gustave Trouvé"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1965",
-          "event": "The Provo group released fifty white bicycles for free public use in Amsterdam, the first bike-sharing trial (most were taken within about a month).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Bicycle-sharing_system",
-            "title": "Bicycle-sharing system"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "1993-11-01",
-          "event": "Yamaha began selling the PAS power-assist bicycle in Kanagawa, Shizuoka and Hyogo prefectures, with national sales in April 1994.",
-          "confidence": "high",
-          "source": {
-            "url": "http://global.yamaha-motor.com/stories/history/stories/0035.html",
-            "title": "Yamaha Motor history: PAS"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2008",
-          "event": "Annual e-bike sales in China rose from 56,000 units in 1998 to over 21 million in 2008, from many manufacturers.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Electric_bicycle",
-            "title": "Electric bicycle"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "The pandemic saw public transit ridership plummet and accelerated the trend toward micromobility options like electric bicycles and scooters.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Micromobility",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-642"
-        },
-        {
-          "year": 2024,
-          "statement": "Micromobility refers to compact personal transportation, like bicycles, skates, and scooters, and companies are making it easier for people to use these devices for greener daily commutes.",
-          "verdict": null,
-          "about": {
-            "title": "Micromobility",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-346"
-        }
-      ]
-    },
-    "tech:edge-ai-offline-assistants-8fb14b21-fb9e-488c-b760-5791ef25fd99": {
-      "level": 8,
-      "explainer": "edge-ai-offline-assistants",
-      "explainer_text": {
-        "headline": "A compressed model runs on the device itself, so a travel request never has to reach the cloud.",
-        "caption": "Translation, landmark recognition and route planning work without a network, and travel data stays on the device."
-      },
-      "description": [
-        "Edge AI Offline Assistants represent a significant shift, moving AI computation from the cloud directly onto user devices like smartphones and wearables. This is achieved through highly compressed large language models and computer vision algorithms, optimized to fit within consumer hardware constraints. Unlike cloud-based AI, these systems perform all processing locally, enabling capabilities such as real-time translation, landmark recognition, and contextual route planning entirely offline. The core technical challenge has been reducing model sizes while preserving accuracy for practical travel applications.",
-        "Connectivity gaps are a persistent problem for travelers, especially in remote areas, regions with limited infrastructure, or when avoiding data roaming costs. Edge AI Offline Assistants solve this by ensuring critical travel functions remain available regardless of network conditions. This also addresses latency issues, providing instantaneous responses for tasks like translating signs or identifying safe routes. Furthermore, local processing enhances user privacy by keeping sensitive travel data on the device.",
-        "Current implementations are appearing in flagship smartphones with dedicated AI processors. Early applications include offline translation, visual landmark identification, and AI-enhanced navigation using pre-downloaded maps. Some travel tech companies are developing specialized offline AI packages for specific regions. As compression techniques advance and hardware improves, these assistants are expected to offer more nuanced cultural guidance and multimodal interactions."
-      ],
-      "history": [
-        {
-          "level": 4,
-          "reached_on": "2002-10",
-          "event": "CMU reported a sign translator with detection, recognition (92.4% on natural signs) and translation integrated in a PDA.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://publications.ri.cmu.edu/a-pda-based-sign-translator",
-            "title": "A PDA-based Sign Translator"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2010-12-16",
-          "event": "Quest Visual released Word Lens 1.0 on iOS: real-time camera text translation running on the phone with no network (English-Spanish), sold through $4.99 language packs.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.macrumors.com/2010/12/17/word-lens-offers-real-time-ios-language-translation",
-            "title": "Word Lens offers real-time iOS language translation"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2020,
-          "statement": "Our devices no longer need to talk to the cloud for us to benefit from the latest AI-driven features.",
-          "verdict": "hit",
-          "about": {
-            "title": "Tiny AI",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2020-008"
         }
       ]
     }
