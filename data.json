@@ -3519,7 +3519,7 @@
       "added_at": "2026-12-26"
     }
   ],
-  "built_at": "2026-12-30T23:06:42.610Z",
+  "built_at": "2026-12-31T09:55:06.364Z",
   "implications": [
     {
       "id": "imp-sig-20240124-kiyomizu-fire-drill",
@@ -3797,7 +3797,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Extends dual pricing from transit into UNESCO heritage sites, raising dedicated restoration revenue while testing price elasticity of demand.",
-      "belief_delta": "Previously assumed residency-based dual pricing would be confined to municipal buses; extending two-tier admission to UNESCO-listed Nijo Castle creates a dedicated heritage restoration revenue stream.",
+      "belief_delta": "Extending two-tier admission to UNESCO-listed Nijo Castle creates a dedicated heritage restoration revenue stream.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3812,7 +3812,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Extending Nijo Castle operations into ticketed evening art exhibitions shifts visitor load out of congested midday hours while generating incremental heritage conservation revenue.",
-      "belief_delta": "Previously assumed heritage site revenue and crowd relief were strictly daytime levers; ticketed evening digital illuminations prove time-dispersal can monetize off-peak hours.",
+      "belief_delta": "Nijo Castle opens in the evening for a ticketed light show, a way to move visits out of the busy hours.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3827,7 +3827,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Reinforces that zoning alone is insufficient without active facility-level inspections and on-site management in historic machiya neighborhoods.",
-      "belief_delta": "Previously assumed residential zoning restrictions alone could contain short-term rental nuisance; JTB research shows active facility inspections are essential in machiya wards.",
+      "belief_delta": "JTB research shows active facility inspections are essential in machiya wards.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3841,7 +3841,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "With lodging taking 35.2% of inbound expenditure and long-haul European and North American spenders leading per-capita outlays, Kyoto's top lodging tax tiers remain resilient.",
-      "belief_delta": "Previously assumed higher lodging taxes might compress hotel pricing power; rising Q3 inbound spend led by Western long-haul markets confirms top-tier yield resilience.",
+      "belief_delta": "Visitors spent 3.2% more in the third quarter, and 6.1% more per person.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3856,7 +3856,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Keihan Bus's pilot adds translated commentary on some of its sightseeing routes and leaves the city's fares, accommodation tax, Gion alley rules and heritage protection unchanged.",
-      "belief_delta": "Previously assumed foreign tourists would remain stuck on crowded municipal commuter buses due to language friction; 76-language AI translation makes dedicated sightseeing routes viable at scale.",
+      "belief_delta": "76-language AI translation makes dedicated sightseeing routes viable at scale.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3871,7 +3871,7 @@
       ],
       "direction": "threat",
       "impact_summary": "With 20 source markets hitting October records as foliage season starts, Kyoto's core corridors experience sustained peak crowding despite the sharp drop in Chinese tour groups.",
-      "belief_delta": "Previously assumed autumn crowding depended heavily on Chinese group itineraries; 20 source markets hitting October records confirm structural Golden Route saturation.",
+      "belief_delta": "Japan had 3.91 million visitors in October 2026, a record for one month, with fewer arrivals from China.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3887,7 +3887,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Marks a national precedent in Japanese public transit governance; pending national government clearance, implementation begins in FY2027.",
-      "belief_delta": "Previously assumed dual bus fares were politically infeasible in Japanese public transit; Kyoto City Assembly approval sets a national precedent targeting FY2027 rollout.",
+      "belief_delta": "Kyoto City Assembly approval sets a national precedent targeting FY2027 rollout.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3902,7 +3902,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Establishes a concrete 1.8x price differential tied to residency verification via IC/My Number cards rather than nationality.",
-      "belief_delta": "Previously assumed dual transit pricing risked nationality-discrimination pushback; fixing a 1.8x ratio anchored on IC/My Number residency verification establishes a defensible municipal template.",
+      "belief_delta": "Kyoto sets the bus fare for visitors at 1.8 times the fare for residents, a ratio other cities can look at.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3917,7 +3917,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Kyoto may have to show that its dual bus fare and accommodation tax help balance residents' lives with tourism, as popular destinations move toward long-term management.",
-      "belief_delta": "Previously assumed overtourism interventions were temporary post-reopening patches; popular destinations are moving toward long-term management, and measuring resident satisfaction is becoming a global standard.",
+      "belief_delta": "Popular destinations are moving toward long-term management, and measuring resident satisfaction is becoming a global standard.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3932,7 +3932,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Confirms Kyoto cannot rely on a single-market slowdown to relieve Golden Route congestion; multi-market demand remains at record autumn levels.",
-      "belief_delta": "Previously assumed a sharp fall in Chinese tour groups would naturally decompress Kyoto's autumn peak; record 3.62M November arrivals prove multi-market demand fills every gap.",
+      "belief_delta": "South Korea, Taiwan and the US made up for a 39.5% drop in arrivals from China in November.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3947,7 +3947,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Consolidating inbound verification onto Visit Japan Web and JESTA reinforces digital identity rails that complement Kyoto's My Number-linked dual-pricing architecture.",
-      "belief_delta": "Previously assumed Kyoto's dual-pricing identity verification would be a purely municipal technical burden; national Visit Japan Web and JESTA rails align inbound digital ID infrastructure.",
+      "belief_delta": "National Visit Japan Web and JESTA rails align inbound digital ID infrastructure.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -3962,7 +3962,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Under the draft FY2027 budget, area-wide overtourism projects led by Kyoto City or DMO KYOTO could get national subsidies for two-thirds of costs, up to ¥400 million.",
-      "belief_delta": "Previously assumed Kyoto had to finance overtourism relief primarily through its local lodging tax; the draft FY2027 JTA budget would add national co-funding for area-wide projects led by local governments and DMOs.",
+      "belief_delta": "The draft FY2027 JTA budget would add national co-funding for area-wide projects led by local governments and DMOs.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3975,7 +3975,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:japan-kyoto",
-    "checked_at": "2026-12-30T23:06:42.556Z",
+    "checked_at": "2026-12-31T09:55:06.309Z",
     "gaps": [
       {
         "kind": "unlinked_challenge",
@@ -4160,6 +4160,8 @@
         "caption": "Short context windows keep the conversation fluid across languages, without relying on a human interpreter."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "The pipeline uses speech recognition to turn spoken words into text, then machine translation to render them in another language. A cloned voice speaks the translation with the speaker's vocal tone, rhythm and emotion. At the same time, a generative model adjusts the face so the lips follow the new audio.",
         "Broadcasts, meetings and online videos can reach speakers of other languages without a human interpreter. The limit comes from working live: to keep delay low, the system translates short stretches of speech with little surrounding context."
       ],
@@ -4246,6 +4248,8 @@
         "caption": "With spatial audio, a distant event can feel present instead of staying behind a flat screen."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Arrays of cameras capture people and places from many angles, and software combines the views into volumetric video, a moving three-dimensional recording. Spatial audio places each sound in its direction within that space. In a headset, viewers can turn, step closer and walk around what was recorded.",
         "The format is meant to make a distant event, such as a humanitarian crisis or an environmental disaster, feel present rather than framed on a flat screen. The recordings can also serve as three-dimensional archives of places and events."
       ],
@@ -4320,6 +4324,8 @@
         "caption": "A virtual element can stay anchored to a real spot, so a story can use the furniture already in the room."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Barriers, Dependencies.",
         "A spatial computing headset senses the room and shows it to the wearer through passthrough, a view of the physical surroundings. It draws computer-generated objects over that view. These virtual elements can stay anchored to real spots and respond to the space around them.",
         "The headsets serve immersive stories, games and virtual concerts that turn an ordinary room into the venue. Unlike virtual reality, which replaces the surroundings, they let a story use the furniture and space that are already there."
       ],
@@ -4416,6 +4422,8 @@
         "caption": "Authorities can anticipate a bottleneck and test a fix virtually, before they change anything in the real world."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "Sensors, cameras, connected vehicles, mobile devices and transit systems feed the twin with readings on traffic and movement. Data fusion combines these streams into one continuously updated model of the network. Predictive algorithms and machine learning then forecast traffic patterns, find likely bottlenecks and model how an incident spreads from one road to others.",
         "Transport authorities use the model to try a new signal timing or road layout virtually and to plan responses to major events. Unlike traffic management that reacts after congestion forms, it lets operators act on a predicted problem."
       ],
@@ -4502,6 +4510,8 @@
         "caption": "People heading in similar directions share a ride, even where scattered trips would mean awkward transfers on fixed routes."
       },
       "description": [
+        "It works in real use, and it is the standard choice in the United States.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "A demand-responsive service takes trip requests, typically through a mobile app, and gives each rider a pickup time and a virtual stop. Routing software weighs requests, vehicle locations and traffic, then adjusts each vehicle's path as demand changes. People heading in similar directions share a vehicle.",
         "This kind of transit serves suburban, rural and off-peak travel, where scattered starting points and destinations would force awkward transfers between fixed routes."
       ],
@@ -4556,6 +4566,8 @@
         "caption": "AI reads LiDAR, radar, cameras and GPS to steer, though service today is limited to pilots and early deployments in places such as campuses and airports."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots.",
+        "No record yet: Barriers, Dependencies.",
         "Each autonomous bus or shuttle senses its surroundings with LiDAR, radar and cameras, and uses GPS to locate itself. AI software reads these signals and steers the vehicle along its route. It can run in a dedicated bus corridor or share the road with other traffic.",
         "The aim is to run service without a driver in each vehicle. That makes smaller shuttles, more frequent trips and longer operating hours easier to offer. Mixed traffic is the hard case, because the software must cope with road users who behave unpredictably."
       ],
@@ -4632,6 +4644,8 @@
         "caption": "Piloted at archaeological sites, this kind of remote visit can widen access and help preserve fragile places."
       },
       "description": [
+        "A full prototype has been shown to work.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Virtual visits reach a headset as 360° video or as a digital replica of the site, built with photogrammetry and laser scanning. In a telepresence visit, the person instead controls a robot at the destination, looking around and moving through the place. Spatial audio and haptic feedback can add sound and touch.",
         "The purpose is to open museums, heritage sites and natural parks to people who do not travel there. It can also spare fragile places some of the wear that visitors cause."
       ],
@@ -4698,6 +4712,8 @@
         "caption": "Travel teams can reroute a trip as a threat develops, without waiting for an infrequent government advisory."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "A tourism risk intelligence platform collects feeds such as disease surveillance, satellite weather, crime figures and transport disruptions. Language processing reads news, social media and official advisories in many languages. Machine learning links related risk factors and rates the threat at each location, which a mapping system places geographically.",
         "Travel teams use the ratings to reroute trips, start evacuations or warn travelers nearby. Unlike an occasional government advisory, the assessment changes as a threat develops."
       ],
@@ -4732,38 +4748,20 @@
         "caption": "Travelers with disabilities get support from research to real-time navigation, with more independence."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "The assistant keeps records of features such as entrance widths, elevators, tactile paving, audio signals and quiet spaces. These come from traveler reports, venue details and live sensors, and computer vision can analyze physical spaces. Software matches the records to a traveler's stated needs and answers questions in everyday language. When something such as an elevator fails, it sends an alert and suggests another route.",
         "Such assistants support a journey from early research to finding the way on site. Unlike general travel guides, they aim to say whether a particular place or route suits a particular person."
       ],
       "history": [
         {
-          "level": 1,
-          "reached_on": "2010-12",
-          "event": "Simon Darcy (UTS) surveyed 566 people with disabilities. He found that the type of disability and the level of support needs determine which accessibility criteria and information formats a traveler needs. This is the principle behind detailed, personalized accessibility information.",
-          "confidence": "low",
-          "source": {
-            "url": "https://opus.lib.uts.edu.au/handle/10453/13991",
-            "title": "Inherent complexity: Disability, accessible tourism and accommodation information preferences"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2011-03",
-          "event": "Buhalis and Michopoulou drew on 16 focus groups to propose ICT with profiling and personalisation. With it, travelers with disabilities state their needs and destinations give matching accessibility information. The paper is a design study with no system test.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://staffprofiles.bournemouth.ac.uk/display/journal-article/15141",
-            "title": "Information-enabled tourism destination marketing: Addressing the accessibility market"
-          }
-        },
-        {
           "level": 3,
-          "reached_on": "2014-10",
-          "event": "UW Makeability Lab presented Tohme at UIST 2014. It combines crowdsourcing, computer vision and machine learning to find curb ramps in Google Street View scenes (1,086 scenes, four cities). The CV part alone found 67% of curb ramps.",
+          "reached_on": "2002",
+          "event": "Beale and Briggs reported MAGUS, a GIS tool that helps wheelchair users plan routes around urban barriers. It drew on wheelchair users' knowledge of those barriers, and the project applied and tested it in Northampton, UK.",
           "confidence": "medium",
           "source": {
-            "url": "https://makeabilitylab.cs.washington.edu/media/publications/Hara_TohmeDetectingCurbRampsInGoogleStreetViewUsingCrowdsourcingComputerVisionAndMachineLearning_UIST2014.pdf",
-            "title": "Tohme: Detecting Curb Ramps in Google Street View Using Crowdsourcing, Computer Vision, and Machine Learning"
+            "url": "https://dl.gi.de/items/75b78fd4-ef26-4522-a567-f46d37e5202e/full",
+            "title": "A GIS-based Route Mapping Tool for Disabled Access in Urban Environments"
           }
         },
         {
@@ -4818,6 +4816,8 @@
         "caption": "Cities piloting these systems report shorter dwell times and less illegal parking."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "Cameras, sensors and vehicle location data show which stretches of curb are occupied. Computer vision detects and classifies vehicles, while machine learning predicts demand. The platform then sets the use or price of each space, takes reservations through mobile apps and alerts enforcement officers to violations.",
         "The aim is to reduce double parking, blocked bike lanes and other conflicts at the roadside. Painted zones and fixed signs keep the same rules, whereas a digital curb can favor loading, passenger pickup or vehicle charging at different times."
       ],
@@ -4884,6 +4884,8 @@
         "caption": "New routes, buildings and emergency protocols can be tried in the model without disrupting the streets."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "The city's twin takes in data from connected sensors, traffic cameras, utilities, weather stations and digital maps. Software processes these layers continuously, so changes on the streets show up in the model. Planners use it to spot patterns, test ideas and predict what follows.",
         "City officials can try a new transport route, an emergency plan or a building project in the model before changing anything on the ground. It also gives separate departments a shared picture and supports study of long-term environmental effects."
       ],
@@ -4990,6 +4992,9 @@
         "caption": "Its scale, massing and fit with the surroundings can be judged on the spot, before it is built."
       },
       "description": [
+        "It works in realistic test conditions, and commercial use is at an early stage.",
+        "Too early: Cost, Rules.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "A phone, tablet or headset films the site and draws a three-dimensional model of the proposal over the live view. Computer vision and satellite positioning anchor the model to real coordinates. As the viewer walks around, the virtual structure stays in place among the real streets and buildings.",
         "Planners and residents use it to judge the scale, massing and fit of a project before construction. Unlike blueprints or renderings, it needs no skill in reading drawings, which helps more people comment on a design and spot conflicts early."
       ],
@@ -5286,6 +5291,8 @@
         "caption": "Teams can explore more design options and see their trade-offs before anything is built."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Dependencies.",
         "Planners enter constraints and goals, such as density, sunlight hours, building heights, green space and walking distance to transit. Machine learning models trained on existing urban environments work with parametric rules and optimization algorithms to arrange roads, land uses and buildings. The system returns many candidate layouts that can be compared.",
         "Design teams use it to explore far more options than they could draw by hand, and to catch costly flaws before construction. Visualizing the trade-offs between layouts also gives residents something concrete to discuss."
       ],
@@ -5362,6 +5369,9 @@
         "caption": "Operators get measurable engagement, which helps them show community value beyond physical amenities."
       },
       "description": [
+        "Its parts work together in the lab.",
+        "Too early: Cost, Rules, Adoption.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "The platform brings an event calendar, interest groups and message channels into one app. Property managers post announcements, organize activities and collect feedback through it. Some versions use algorithms to suggest which residents might connect, and add game-like rewards to encourage them to take part.",
         "Its job is to reduce isolation in dense housing by giving neighbors a reason and a place to meet. Operators also get a measure of how many residents take part, beyond what physical amenities show."
       ],
@@ -5408,6 +5418,8 @@
         "caption": "With signal countdowns broadcast alongside, these systems can cut transit travel times by 10–25% and make schedules more reliable."
       },
       "description": [
+        "It works in real use, and early adopters use it in the United States: 13% of U.S. public transit management agencies surveyed.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "The signal priority system takes in live vehicle positions, intersection camera counts and transit schedules. Predictive models estimate when a bus, tram or emergency vehicle reaches a junction. The controller then holds a green light longer or triggers one early. Connected vehicles can also receive countdowns that show the signal phase and the time left in it.",
         "The aim is to keep public transit on schedule and cut idling without building new roads, unlike fixed timing plans that ignore where vehicles are. Its built-in limit is that green time at a junction is shared, so favoring one approach can lengthen queues on cross streets."
       ],
@@ -5472,6 +5484,8 @@
         "caption": "A verifier can check the issuer's signature, often using public keys and a distributed ledger, without relying on the issuer each time."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots.",
+        "No record yet: Cost, Barriers, Dependencies.",
         "A trusted issuer signs a credential cryptographically, and the holder stores it in the identity wallet, for example on a phone. When a service asks for proof, the holder presents only the details it needs. The verifier checks the issuer's signature using public keys, often recorded on a distributed ledger, without contacting the issuer each time.",
         "These wallets let a person prove facts about themselves while keeping control of the data, instead of leaving it with central organizations. Sharing only selected details reduces how much personal information each service receives."
       ],
@@ -5568,6 +5582,8 @@
         "caption": "Listeners hear translated speech that keeps the original tone and pacing, and on video the mouth is redrawn to match the new sounds."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage: 30,000,000 users.",
+        "No record yet: Barriers, Dependencies.",
         "Speech recognition picks out the words in the incoming audio, and machine translation renders them in the target language. A cloned voice speaks the result with the original tone and pacing. When video is available, the system reshapes the speaker's lips to match the new sounds.",
         "The job is to let one speaker reach audiences in several languages without human interpreters, for example in broadcasts, conferences and webinars."
       ],
@@ -5649,6 +5665,8 @@
     "tech:crowd-flow-monitoring-5d7e6c4c-cf68-5e5e-adeb-382cc7454472": {
       "level": 9,
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Crowd flow monitoring takes readings from sensors placed around a station, street or site. Cameras count heads or estimate how densely people stand. Lidar measures distances with laser pulses and builds a three-dimensional picture without faces, while radio receivers pick up signals from nearby phones. Software turns these readings into live maps, alerts and short forecasts.",
         "Operators use it mainly to spot dangerous crowding, such as an overfull platform, before it leads to a crush. Radio-based counting has a built-in blind spot: it sees devices, not people."
       ]
@@ -5661,6 +5679,8 @@
         "caption": "If the site is damaged or destroyed, the digital record survives and can still be studied from far away."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "Capture teams scan a site or object with high-resolution 3D scanners or LiDAR, which measures distance with laser pulses. Photogrammetry adds shape and texture from overlapping photographs, and software builds these into an immersive model. Spectral imaging can reveal details the eye misses, while repeated captures document change over time.",
         "The models preserve a record that survives if the original is damaged or destroyed by conflict, extreme weather or development. They also let people study or tour fragile and inaccessible places from far away, as a complement to physical conservation."
       ],
@@ -5735,6 +5755,8 @@
         "caption": "Planners can spot a likely bottleneck, test redirecting visitors in the model and then act ahead of the crowd."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "The twin joins a 3D model of a city or region with data from sensors, mobile devices and social media. Mapping software, computer vision and machine learning turn these inputs into a view of visitor movements, infrastructure use and environmental conditions. Planners then change something in the model, such as an attraction's opening hours, and simulate the effect.",
         "It is meant to help destination managers spot bottlenecks and spread visitors more evenly. A plan to redirect people can be tried on the replica before it reaches the streets."
       ],
@@ -5801,6 +5823,8 @@
         "caption": "Growers see how conditions differ across a field and can act on the patch that needs it, instead of relying on a few readings."
       },
       "description": [
+        "It is fully proven.",
+        "No record yet: Barriers, Adoption, Fiction, Dependencies.",
         "Sensor nodes placed in fields and farm buildings take readings of local conditions and machinery. They send the data over long-range, low-power radio or cellular links, such as LoRaWAN or NB-IoT. Some nodes process readings themselves and raise an alert at once, without waiting for a central system.",
         "Continuous readings replace occasional samples taken by hand. Growers can see how conditions differ across a field and treat only the patch that needs it. Monitoring machinery also helps them service equipment before it fails."
       ],
@@ -5987,6 +6011,8 @@
         "caption": "Planners get documented feedback that can surface concerns early, though digital access and representative input remain challenges."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Dependencies.",
         "A participation platform puts planning documents online as interactive maps or 3D models, often built on geographic information systems. Residents explore a proposal, then respond through surveys, comments or discussion features. Planners receive these contributions as a documented record of community priorities. Some versions link to a digital twin of the city to show effects on traffic, sunlight or green space.",
         "These platforms let people take part at times and in formats that suit them, and help planners spot concerns early. Their built-in limit is the online channel itself: residents without digital access are left out, so the comments may not represent the whole community."
       ],
@@ -6051,6 +6077,8 @@
         "caption": "With signal countdowns broadcast alongside, these systems can cut transit travel times by 10–25% and make schedules more reliable."
       },
       "description": [
+        "It works in real use, and early adopters use it in the United States: 13% of U.S. public transit management agencies surveyed.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "The signal priority system takes in live vehicle positions, intersection camera counts and transit schedules. Predictive models estimate when a bus, tram or emergency vehicle reaches a junction. The controller then holds a green light longer or triggers one early. Connected vehicles can also receive countdowns that show the signal phase and the time left in it.",
         "The aim is to keep public transit on schedule and cut idling without building new roads, unlike fixed timing plans that ignore where vehicles are. Its built-in limit is that green time at a junction is shared, so favoring one approach can lengthen queues on cross streets."
       ],
@@ -6115,6 +6143,8 @@
         "caption": "Weeds are spot-treated and crops are fed one by one, and companies report significant cuts in herbicide use."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Barriers, Dependencies.",
         "Each robot locates itself by satellite positioning and maps its surroundings with cameras and sensors such as lidar. Vision models tell crops from weeds, judge plant health and spot ripe produce. Tools on the robot then spray, feed or pick the individual plant, and several robots can share tasks over a wireless mesh network.",
         "These machines take on repetitive field work where labor is scarce. Instead of treating a whole field alike, they apply herbicide or nutrients only where a plant needs it. Their light weight also presses the soil less than heavy machinery does."
       ],
@@ -6201,6 +6231,8 @@
         "caption": "Alerts can reach police or private security quickly, while continuous surveillance and data retention become open governance questions."
       },
       "description": [
+        "It is fully proven, but commercial use is at an early stage: 120,000 cameras.",
+        "No record yet: Fiction, Dependencies.",
         "Cameras along neighborhood streets run computer vision on the device itself and recognize license plates automatically. Each is connected to a cloud service that combines the feeds of residential and commercial subscribers. When an alert arises, the network routes it quickly to private security or police.",
         "The network is meant to deter property crime and vehicle theft by joining separately owned cameras into one view of an area. Its reach depends on how densely the cameras are placed, and the same coverage amounts to continuous surveillance of public space."
       ],
@@ -6267,70 +6299,6 @@
         }
       ]
     },
-    "tech:museum-conservation-lighting-7d7f5fbe-cb97-479e-831d-31a9b20b6712": {
-      "level": 7,
-      "explainer": "museum-conservation-lighting",
-      "explainer_text": {
-        "headline": "Each object gets a light budget, and the lighting adjusts how fast it is spent.",
-        "caption": "Damaging UV and infrared are removed, and light runs higher at peak hours and lower in quiet periods to conserve the object's exposure."
-      },
-      "description": [
-        "Conservation lighting uses tunable LED arrays and optical filters to remove ultraviolet and infrared radiation and to shape the visible spectrum. The system records the total light each object receives against a budget set by its material and condition. Sensors and automated controls can raise the light while visitors are present and dim it during quiet periods.",
-        "The goal is to keep colors readable without relying only on dim galleries and short display periods. Light damage builds up and cannot be reversed, so careful lighting can slow the fading of pigments, textiles and paper but cannot undo it."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1888-07",
-          "event": "Russell and Abney's report on the action of light on water colours was laid before the UK Parliament, describing light-induced fading of artworks.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://api.parliament.uk/historic-hansard/commons/1888/jul/09/literature-science-and-art-action-of",
-            "title": "Literature, Science and Art: Action of Light on Water Colours (Hansard, 9 July 1888)"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1989",
-          "event": "David Saunders of the National Gallery, London published tests of several types of filters that remove ultraviolet radiation from artificial light sources for lighting paintings, alongside colour rendering.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.nationalgallery.org.uk/paintings/research/technical-bulletin/ultra-violet-filters-for-artificial-light-sources",
-            "title": "Ultra-Violet Filters for Artificial Light Sources, National Gallery Technical Bulletin Vol. 13"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1999-02",
-          "event": "Christopher Cuttle's study at the Lighting Research Center, Rensselaer, built a three-band museum source from MR lamps and band-pass filters and tested it in two test offices. Subjects matched it to MR lamp light at lower irradiance.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://cool.culturalheritage.org/jaic/articles/jaic39-02-004_2.html",
-            "title": "A proposal to reduce the exposure to light of museum objects without reducing illuminance or the level of visual satisfaction of museum visitors (JAIC 39:2), experimental method"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2005-05",
-          "event": "A seven-LED fixture (Lumileds Luxeon emitters, CRI above 90, 2800-6000 K) lit the Mona Lisa in the Louvre's new gallery. The team said it removes the UV and IR of conventional sources.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.buildings.com/55256972",
-            "title": "Fraen LED fixture sheds new light on Mona Lisa"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2011-04",
-          "event": "National Gallery, London announced LED lighting trials in Sainsbury Wing Room 62 and Wilkins Rooms 6-8, producing no UV and linked to automatic roof-blind control, and decided to install in all galleries.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://nationalgallery.org.uk/about-us/press-and-media/press-releases/paintings-newly-illuminated-at-the-national-gallery",
-            "title": "Paintings newly illuminated at the National Gallery"
-          }
-        }
-      ]
-    },
     "tech:tunable-spectrum-leds-a1fc9e64-1f1f-4317-8875-93b0c4e67376": {
       "level": 9,
       "explainer": "tunable-spectrum-leds",
@@ -6339,6 +6307,8 @@
         "caption": "Unlike static lighting, it can support alertness during work and help prepare for sleep in the evening."
       },
       "description": [
+        "It is fully proven.",
+        "No record yet: Barriers, Adoption, Fiction, Dependencies.",
         "Tunable spectrum LEDs combine several channels, each emitting a different part of the spectrum. A driver sets the strength of every channel separately, following a control program that makes the changes gradual. Some systems also use sensors to adjust for the surrounding light.",
         "The lighting follows the shifts of natural daylight to suit the body's daily clock. Light rich in blue suppresses melatonin, the sleep hormone, and supports alertness, while warmer light with less blue suits the evening."
       ],
@@ -6415,6 +6385,240 @@
         }
       ]
     },
+    "tech:museum-conservation-lighting-7d7f5fbe-cb97-479e-831d-31a9b20b6712": {
+      "level": 7,
+      "explainer": "museum-conservation-lighting",
+      "explainer_text": {
+        "headline": "Each object gets a light budget, and the lighting adjusts how fast it is spent.",
+        "caption": "Damaging UV and infrared are removed, and light runs higher at peak hours and lower in quiet periods to conserve the object's exposure."
+      },
+      "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
+        "Conservation lighting uses tunable LED arrays and optical filters to remove ultraviolet and infrared radiation and to shape the visible spectrum. The system records the total light each object receives against a budget set by its material and condition. Sensors and automated controls can raise the light while visitors are present and dim it during quiet periods.",
+        "The goal is to keep colors readable without relying only on dim galleries and short display periods. Light damage builds up and cannot be reversed, so careful lighting can slow the fading of pigments, textiles and paper but cannot undo it."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1888-07",
+          "event": "Russell and Abney's report on the action of light on water colours was laid before the UK Parliament, describing light-induced fading of artworks.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://api.parliament.uk/historic-hansard/commons/1888/jul/09/literature-science-and-art-action-of",
+            "title": "Literature, Science and Art: Action of Light on Water Colours (Hansard, 9 July 1888)"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1989",
+          "event": "David Saunders of the National Gallery, London published tests of several types of filters that remove ultraviolet radiation from artificial light sources for lighting paintings, alongside colour rendering.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.nationalgallery.org.uk/paintings/research/technical-bulletin/ultra-violet-filters-for-artificial-light-sources",
+            "title": "Ultra-Violet Filters for Artificial Light Sources, National Gallery Technical Bulletin Vol. 13"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1999-02",
+          "event": "Christopher Cuttle's study at the Lighting Research Center, Rensselaer, built a three-band museum source from MR lamps and band-pass filters and tested it in two test offices. Subjects matched it to MR lamp light at lower irradiance.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://cool.culturalheritage.org/jaic/articles/jaic39-02-004_2.html",
+            "title": "A proposal to reduce the exposure to light of museum objects without reducing illuminance or the level of visual satisfaction of museum visitors (JAIC 39:2), experimental method"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2005-05",
+          "event": "A seven-LED fixture (Lumileds Luxeon emitters, CRI above 90, 2800-6000 K) lit the Mona Lisa in the Louvre's new gallery. The team said it removes the UV and IR of conventional sources.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.buildings.com/55256972",
+            "title": "Fraen LED fixture sheds new light on Mona Lisa"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2011-04",
+          "event": "National Gallery, London announced LED lighting trials in Sainsbury Wing Room 62 and Wilkins Rooms 6-8, producing no UV and linked to automatic roof-blind control, and decided to install in all galleries.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://nationalgallery.org.uk/about-us/press-and-media/press-releases/paintings-newly-illuminated-at-the-national-gallery",
+            "title": "Paintings newly illuminated at the National Gallery"
+          }
+        }
+      ]
+    },
+    "tech:zero-knowledge-identity-credentials-880f6db9-e1af-46ab-b2c4-04a7b2279389": {
+      "level": 6,
+      "explainer": "zero-knowledge-identity-credentials",
+      "explainer_text": {
+        "headline": "A proof shows that a requirement is met while the personal data behind it stays private.",
+        "caption": "A provider can check eligibility, such as a credit score threshold or a region, without collecting the financial history or exact location."
+      },
+      "description": [
+        "A full prototype has been shown to work, and use is still limited to pilots.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
+        "A zero-knowledge credential starts from verified attributes about a person, which can be stored in a digital identity wallet. The wallet produces a cryptographic proof, using methods such as zk-SNARKs or zk-STARKs, that an attribute meets a requirement. The service checks the proof and learns that the claim holds, but does not see the underlying record.",
+        "These credentials let a provider check eligibility, such as age, region or a credit score threshold, without collecting a full personal history. That leaves less sensitive data stored where it can leak."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1985",
+          "event": "Goldwasser, Micali and Rackoff publish 'The Knowledge Complexity of Interactive Proof-Systems', which introduces zero-knowledge proofs: a claim is proved valid and nothing else is revealed.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Zero-knowledge_proof",
+            "title": "Zero-knowledge proof"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1985-10",
+          "event": "David Chaum publishes 'Security without identification', proposing pseudonym-based anonymous credentials that a holder shows without linking to identity.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Digital_credential",
+            "title": "Digital credential"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2016-05",
+          "event": "Microsoft Research presents Cinderella at IEEE S&P 2016. It uses Pinocchio zk-SNARK proofs to turn existing X.509 certificates into anonymous credentials with selective disclosure, and it is evaluated on TLS and Helios voting access control.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.microsoft.com/en-us/research/?p=238089",
+            "title": "Cinderella: Turning Shabby X.509 Certificates into Elegant Anonymous Credentials with the Magic of Verifiable Computation"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2023-01-02",
+          "event": "Babel and Sedlmeir describe a prototype of zk-SNARK-based anonymous credentials for digital wallets and run performance tests on edge devices.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/abs/2301.00823",
+            "title": "Bringing data minimization to digital wallets at scale with general-purpose zero-knowledge proofs"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2023-05",
+          "event": "zk-creds, zkSNARK anonymous credentials built from existing identity documents, is tested in a real-world scenario: a holder uses a real passport to access age-restricted videos anonymously, and identity assertions take less than 150 ms.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://par.nsf.gov/biblio/10439012",
+            "title": "zk-creds: Flexible Anonymous Credentials from zkSNARKs and Existing Identity Infrastructure"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2024-12-19",
+          "event": "Microsoft Research releases Crescent, a zk-SNARK credential library with a full demo system. A browser-extension wallet presents an over-18 proof from an mDL to a social network and a proof of employment from a JWT.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://christianpaquin.github.io/2024-12-19-crescent-creds.html",
+            "title": "Crescent credentials"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2015,
+          "statement": "With all of the hacking scandals that plagued us in 2015, some organizations are turning to zero-knowledge proofs, which allows one party to verify data without conveying any additional information (like how or why the mathematical statement is true).",
+          "verdict": "persisted",
+          "about": {
+            "title": "Zero-Knowledge Proofs",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2016-003"
+        },
+        {
+          "year": 2016,
+          "statement": "With all of the hacking scandals that have plagued us in the past few years, smart businesses and organizations are turning to zero-knowledge proofs, which allows one party to verify data without conveying any additional information (like how or why the mathematical statement is true).",
+          "verdict": "persisted",
+          "about": {
+            "title": "Zero-Knowledge Proofs",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2017-009"
+        },
+        {
+          "year": 2019,
+          "statement": "Zero-Knowledge Proofs Go Commercial",
+          "verdict": "persisted",
+          "about": {
+            "title": "Zero-Knowledge Proofs Go Commercial",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-078"
+        },
+        {
+          "year": 2020,
+          "statement": "With all of the hacking scandals that have plagued us in the past several years, we will see an increase in popularity of something called “zero-knowledge proofs,” which allow one side to verify data without conveying any additional information (such as how or why something is true).",
+          "verdict": "persisted",
+          "about": {
+            "title": "Zero-Knowledge Proofs Go Commercial",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-329"
+        },
+        {
+          "year": 2021,
+          "statement": "With all the hacking scandals that have plagued us in the past several years, we will see a transition to something called zero-knowledge proofs, which allow one party to verify data without conveying any additional information.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Zero-Knowledge Proofs Go Commercial",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-305"
+        },
+        {
+          "year": 2022,
+          "statement": "With all the hacking scandals that have plagued us in the past several years, we will see a transition to something called zero-knowledge proofs, which allow one party to verify data without conveying any additional information.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Zero-Knowledge Proofs Go Commercial",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-324"
+        },
+        {
+          "year": 2023,
+          "statement": "With all the hacking scandals that have plagued us in the past several years, we will begin to see a transition to something called zero-knowledge proofs, which allow one party to verify data without conveying any additional information.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Zero-Knowledge Proofs Go Commercial",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-527"
+        },
+        {
+          "year": 2024,
+          "statement": "Zero-knowledge proofs (ZKPs) aren’t new: They were theorized back in the 1980s by researchers at New York University and were first deployed at scale with the 2016 launch of ZCash, a privacy-focused cryptocurrency based on bitcoin’s codebase.",
+          "verdict": null,
+          "about": {
+            "title": "Zero-Knowledge Proofs",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-118"
+        },
+        {
+          "year": 2025,
+          "statement": "Advanced cryptographic technology, particularly “zero-knowledge proofs” (ZKPs), is revolutionizing blockchain capabilities.",
+          "verdict": null,
+          "about": {
+            "title": "Advanced Cyptography for Privacy and Efficiency",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-132"
+        }
+      ]
+    },
     "tech:zero-knowledge-infrastructure-883cc188-b954-4832-89cb-61b381d3a3b9": {
       "level": 8,
       "explainer": "zero-knowledge-infrastructure",
@@ -6423,6 +6627,8 @@
         "caption": "Identity and compliance checks can be verified while the underlying data stays private, though performance still needs work."
       },
       "description": [
+        "It works in real use, and early adopters use it.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "A zero-knowledge proof starts with a prover, who holds private data and builds mathematical evidence that a claim about it is true. A verifier checks that evidence and learns whether the claim holds, without seeing the data. Compact forms, called zk-SNARKs and zk-STARKs, let a tiny proof confirm a very large computation quickly.",
         "The proofs let someone show they are old enough without sharing other details, or let a blockchain accept work computed elsewhere without repeating it. The burden falls on the prover: building a proof takes time, and the circuits that encode each computation are hard to audit."
       ],
@@ -6590,172 +6796,42 @@
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-132"
         }
       ]
-    },
-    "tech:zero-knowledge-identity-credentials-880f6db9-e1af-46ab-b2c4-04a7b2279389": {
-      "level": 6,
-      "explainer": "zero-knowledge-identity-credentials",
-      "explainer_text": {
-        "headline": "A proof shows that a requirement is met while the personal data behind it stays private.",
-        "caption": "A provider can check eligibility, such as a credit score threshold or a region, without collecting the financial history or exact location."
+    }
+  },
+  "compare_finding": {
+    "text": "Venice, Barcelona, Kyoto, Machu Picchu and Angkor receive more visitors than in 2023, Petra and Galápagos fewer.",
+    "line": "Visitors",
+    "since": 2023,
+    "share": false,
+    "maps": {
+      "jordan-petra": {
+        "from": 1.155,
+        "to": 0.58255
       },
-      "description": [
-        "A zero-knowledge credential starts from verified attributes about a person, which can be stored in a digital identity wallet. The wallet produces a cryptographic proof, using methods such as zk-SNARKs or zk-STARKs, that an attribute meets a requirement. The service checks the proof and learns that the claim holds, but does not see the underlying record.",
-        "These credentials let a provider check eligibility, such as age, region or a credit score threshold, without collecting a full personal history. That leaves less sensitive data stored where it can leak."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1985",
-          "event": "Goldwasser, Micali and Rackoff publish 'The Knowledge Complexity of Interactive Proof-Systems', which introduces zero-knowledge proofs: a claim is proved valid and nothing else is revealed.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Zero-knowledge_proof",
-            "title": "Zero-knowledge proof"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1985-10",
-          "event": "David Chaum publishes 'Security without identification', proposing pseudonym-based anonymous credentials that a holder shows without linking to identity.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Digital_credential",
-            "title": "Digital credential"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2016-05",
-          "event": "Microsoft Research presents Cinderella at IEEE S&P 2016. It uses Pinocchio zk-SNARK proofs to turn existing X.509 certificates into anonymous credentials with selective disclosure, and it is evaluated on TLS and Helios voting access control.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.microsoft.com/en-us/research/?p=238089",
-            "title": "Cinderella: Turning Shabby X.509 Certificates into Elegant Anonymous Credentials with the Magic of Verifiable Computation"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2023-01-02",
-          "event": "Babel and Sedlmeir describe a prototype of zk-SNARK-based anonymous credentials for digital wallets and run performance tests on edge devices.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://arxiv.org/abs/2301.00823",
-            "title": "Bringing data minimization to digital wallets at scale with general-purpose zero-knowledge proofs"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2023-05",
-          "event": "zk-creds, zkSNARK anonymous credentials built from existing identity documents, is tested in a real-world scenario: a holder uses a real passport to access age-restricted videos anonymously, and identity assertions take less than 150 ms.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://par.nsf.gov/biblio/10439012",
-            "title": "zk-creds: Flexible Anonymous Credentials from zkSNARKs and Existing Identity Infrastructure"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2024-12-19",
-          "event": "Microsoft Research releases Crescent, a zk-SNARK credential library with a full demo system. A browser-extension wallet presents an over-18 proof from an mDL to a social network and a proof of employment from a JWT.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://christianpaquin.github.io/2024-12-19-crescent-creds.html",
-            "title": "Crescent credentials"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2015,
-          "statement": "With all of the hacking scandals that plagued us in 2015, some organizations are turning to zero-knowledge proofs, which allows one party to verify data without conveying any additional information (like how or why the mathematical statement is true).",
-          "verdict": "persisted",
-          "about": {
-            "title": "Zero-Knowledge Proofs",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2016-003"
-        },
-        {
-          "year": 2016,
-          "statement": "With all of the hacking scandals that have plagued us in the past few years, smart businesses and organizations are turning to zero-knowledge proofs, which allows one party to verify data without conveying any additional information (like how or why the mathematical statement is true).",
-          "verdict": "persisted",
-          "about": {
-            "title": "Zero-Knowledge Proofs",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2017-009"
-        },
-        {
-          "year": 2019,
-          "statement": "Zero-Knowledge Proofs Go Commercial",
-          "verdict": "persisted",
-          "about": {
-            "title": "Zero-Knowledge Proofs Go Commercial",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-078"
-        },
-        {
-          "year": 2020,
-          "statement": "With all of the hacking scandals that have plagued us in the past several years, we will see an increase in popularity of something called “zero-knowledge proofs,” which allow one side to verify data without conveying any additional information (such as how or why something is true).",
-          "verdict": "persisted",
-          "about": {
-            "title": "Zero-Knowledge Proofs Go Commercial",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-329"
-        },
-        {
-          "year": 2021,
-          "statement": "With all the hacking scandals that have plagued us in the past several years, we will see a transition to something called zero-knowledge proofs, which allow one party to verify data without conveying any additional information.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Zero-Knowledge Proofs Go Commercial",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-305"
-        },
-        {
-          "year": 2022,
-          "statement": "With all the hacking scandals that have plagued us in the past several years, we will see a transition to something called zero-knowledge proofs, which allow one party to verify data without conveying any additional information.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Zero-Knowledge Proofs Go Commercial",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-324"
-        },
-        {
-          "year": 2023,
-          "statement": "With all the hacking scandals that have plagued us in the past several years, we will begin to see a transition to something called zero-knowledge proofs, which allow one party to verify data without conveying any additional information.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Zero-Knowledge Proofs Go Commercial",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-527"
-        },
-        {
-          "year": 2024,
-          "statement": "Zero-knowledge proofs (ZKPs) aren’t new: They were theorized back in the 1980s by researchers at New York University and were first deployed at scale with the 2016 launch of ZCash, a privacy-focused cryptocurrency based on bitcoin’s codebase.",
-          "verdict": null,
-          "about": {
-            "title": "Zero-Knowledge Proofs",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-118"
-        },
-        {
-          "year": 2025,
-          "statement": "Advanced cryptographic technology, particularly “zero-knowledge proofs” (ZKPs), is revolutionizing blockchain capabilities.",
-          "verdict": null,
-          "about": {
-            "title": "Advanced Cyptography for Privacy and Efficiency",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-132"
-        }
-      ]
+      "italy-venice": {
+        "from": 5.664611,
+        "to": 5.858664999999999
+      },
+      "spain-barcelona": {
+        "from": 15.6,
+        "to": 16
+      },
+      "japan-kyoto": {
+        "from": 50.28,
+        "to": 62.79
+      },
+      "peru-machu-picchu": {
+        "from": 0.956,
+        "to": 1.5423499999999999
+      },
+      "cambodia-angkor": {
+        "from": 0.7980689999999999,
+        "to": 0.955131
+      },
+      "ecuador-galapagos": {
+        "from": 0.32947499999999996,
+        "to": 0.290404
+      }
     }
   }
 }
