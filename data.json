@@ -827,7 +827,163 @@
         "people": []
       }
     ],
-    "links": []
+    "links": [
+      {
+        "to": "kyoto-transit-bureau",
+        "kind": "offered_by",
+        "from": "pol-dual-bus-fare"
+      },
+      {
+        "to": "kyoto-residents",
+        "kind": "serves",
+        "from": "pol-dual-bus-fare"
+      },
+      {
+        "to": "international-visitors",
+        "kind": "affects",
+        "from": "pol-dual-bus-fare"
+      },
+      {
+        "to": "domestic-visitors",
+        "kind": "affects",
+        "from": "pol-dual-bus-fare"
+      },
+      {
+        "to": "digital-ic-mynumber",
+        "kind": "sells_through",
+        "from": "pol-dual-bus-fare"
+      },
+      {
+        "to": "cap-tiered-pricing",
+        "kind": "made_with",
+        "from": "pol-dual-bus-fare"
+      },
+      {
+        "to": "kyoto-city",
+        "kind": "offered_by",
+        "from": "pol-accommodation-tax"
+      },
+      {
+        "to": "international-visitors",
+        "kind": "affects",
+        "from": "pol-accommodation-tax"
+      },
+      {
+        "to": "proc-tax-allocation",
+        "kind": "made_with",
+        "from": "pol-accommodation-tax"
+      },
+      {
+        "to": "cap-tiered-pricing",
+        "kind": "made_with",
+        "from": "pol-accommodation-tax"
+      },
+      {
+        "to": "kyoto-residents",
+        "kind": "serves",
+        "from": "pol-nijo-dual-pricing"
+      },
+      {
+        "to": "international-visitors",
+        "kind": "affects",
+        "from": "pol-nijo-dual-pricing"
+      },
+      {
+        "to": "gion-council",
+        "kind": "offered_by",
+        "from": "pol-gion-alley-ban"
+      },
+      {
+        "to": "kyoto-residents",
+        "kind": "serves",
+        "from": "pol-gion-alley-ban"
+      },
+      {
+        "to": "proc-minpaku-inspections",
+        "kind": "made_with",
+        "from": "pol-minpaku-enforcement"
+      },
+      {
+        "to": "kyoto-transit-bureau",
+        "kind": "offered_by",
+        "from": "off-sightseeing-express"
+      },
+      {
+        "to": "cap-crowd-dispersal",
+        "kind": "made_with",
+        "from": "off-sightseeing-express"
+      },
+      {
+        "to": "kyoto-station-gateway",
+        "kind": "sells_through",
+        "from": "off-sightseeing-express"
+      },
+      {
+        "to": "dmo-kyoto",
+        "kind": "offered_by",
+        "from": "hands-free-kyoto"
+      },
+      {
+        "to": "agency-cultural-affairs",
+        "kind": "delivers_with",
+        "from": "cap-heritage-fire-defense"
+      },
+      {
+        "to": "kyoto-city",
+        "kind": "performed_by",
+        "from": "proc-tax-allocation"
+      },
+      {
+        "to": "machiya-districts",
+        "kind": "affects",
+        "from": "proc-minpaku-inspections"
+      },
+      {
+        "to": "pol-accommodation-tax",
+        "kind": "regulates",
+        "from": "kyoto-city-assembly"
+      },
+      {
+        "to": "pol-dual-bus-fare",
+        "kind": "regulates",
+        "from": "kyoto-city-assembly"
+      },
+      {
+        "to": "pol-nijo-dual-pricing",
+        "kind": "regulates",
+        "from": "kyoto-city-assembly"
+      },
+      {
+        "to": "kyoto-residents",
+        "kind": "affects",
+        "from": "ctx-kanko-kogai"
+      },
+      {
+        "to": "kyoto-transit-bureau",
+        "kind": "affects",
+        "from": "ctx-kanko-kogai"
+      },
+      {
+        "to": "international-visitors",
+        "kind": "affects",
+        "from": "ctx-inbound-shift"
+      },
+      {
+        "to": "unesco-wooden-heritage",
+        "kind": "affects",
+        "from": "ctx-basin-heat-fire"
+      },
+      {
+        "to": "cap-heritage-fire-defense",
+        "kind": "affects",
+        "from": "ctx-basin-heat-fire"
+      },
+      {
+        "to": "proc-fire-drills",
+        "kind": "coordinates",
+        "from": "agency-cultural-affairs"
+      }
+    ]
   },
   "doc_links": [],
   "starlings_live": null,
@@ -3519,7 +3675,7 @@
       "added_at": "2026-12-26"
     }
   ],
-  "built_at": "2026-12-31T09:55:06.364Z",
+  "built_at": "2027-01-01T13:20:17.648Z",
   "implications": [
     {
       "id": "imp-sig-20240124-kiyomizu-fire-drill",
@@ -3975,7 +4131,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:japan-kyoto",
-    "checked_at": "2026-12-31T09:55:06.309Z",
+    "checked_at": "2027-01-01T13:20:17.597Z",
     "gaps": [
       {
         "kind": "unlinked_challenge",
@@ -4178,12 +4334,12 @@
         },
         {
           "level": 3,
-          "reached_on": "2019-10",
-          "event": "Face-to-Face Translation (IIIT Hyderabad): speech-to-speech translation from existing modules plus LipGAN to produce a lip-synced talking face for the translated audio; evaluated on LRW and by human study.",
-          "confidence": "low",
+          "reached_on": "1999-08",
+          "event": "Ritter, Meier, Yang and Waibel presented Face Translation, a system that translates a spoken utterance into another language and outputs video of the speaker's face with lips matched to the translation.",
+          "confidence": "medium",
           "source": {
-            "url": "https://arxiv.org/abs/2003.00418",
-            "title": "Towards Automatic Face-to-Face Translation"
+            "url": "https://www.isca-archive.org/avsp_1999/ritter99_avsp.html",
+            "title": "Face translation: A multimodal translation agent"
           }
         },
         {
@@ -4614,12 +4770,12 @@
         },
         {
           "level": 8,
-          "reached_on": "2016-05",
-          "event": "Navya's Arma driverless shuttle was sold to and used by a customer: EDF replaced a diesel bus with an Arma at the Civaux nuclear plant, and the Arma was offered for sale.",
-          "confidence": "medium",
+          "reached_on": "2014-01-06",
+          "event": "Induct launched Navia, an electric driverless shuttle, in the United States and announced it as commercially available.",
+          "confidence": "high",
           "source": {
-            "url": "https://cleantechnica.com/2016/05/16/first-autonomous-electric-vehicle-hits-the-road/",
-            "title": "First Autonomous Electric Vehicle Hits The Road"
+            "url": "https://prnewswire.com/news-releases/induct-launches-navia-the-first-100-percent-electric-self-driving-shuttle-in-the-us-238980311.html",
+            "title": "Induct launches Navia, the first 100 percent electric self-driving shuttle in the US"
           }
         }
       ],
@@ -5309,12 +5465,12 @@
         },
         {
           "level": 3,
-          "reached_on": "2011-02",
-          "event": "Yusuf, Georgakis and Nwagboso (Univ. of Wolverhampton) published an L-system plus genetic-algorithm method that generates and optimizes urban regeneration layouts (lot subdivision and building placement).",
-          "confidence": "medium",
+          "reached_on": "1999-06",
+          "event": "Richard Balling and colleagues at Brigham Young University used a genetic algorithm to generate and compare land-use and street-corridor plans for Provo, Utah, and published the work in the Journal of Urban Planning and Development.",
+          "confidence": "high",
           "source": {
-            "url": "https://www.itcon.org/paper/2011/22",
-            "title": "Procedural lot generation for evolutionary urban layout optimization in urban regeneration decision support"
+            "url": "https://magazine.byu.edu/article/propagating-city-plans",
+            "title": "Propagating City Plans: A Genetic Approach to the Problems of Urban Growth"
           }
         },
         {
@@ -5669,6 +5825,38 @@
         "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Crowd flow monitoring takes readings from sensors placed around a station, street or site. Cameras count heads or estimate how densely people stand. Lidar measures distances with laser pulses and builds a three-dimensional picture without faces, while radio receivers pick up signals from nearby phones. Software turns these readings into live maps, alerts and short forecasts.",
         "Operators use it mainly to spot dangerous crowding, such as an overfull platform, before it leads to a crush. Radio-based counting has a built-in blind spot: it sees devices, not people."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1987-10-02",
+          "event": "Mitsubishi Electric filed a Japanese patent application, later granted as US 4,924,416, for detecting how crowded an elevator hall is from television camera images.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US4924416A/en",
+            "title": null
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2017-11-15",
+          "event": "London Luton Airport chose Xovis, after competitive bidding, to supply 3D sensors and software that track passengers anonymously at its checkpoints.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.aviationpros.com/airport-business/security-safety-compliance/press-release/12381348/xovis-ag-london-luton-airport-chooses-xovis",
+            "title": "London Luton Airport Chooses Xovis"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2019-01-30",
+          "event": "A market report announcement listed many vendors of crowd analytics, including NEC, Nokia, Sightcorp, AGT International, CrowdVision and iOmniscient.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://prnewswire.com/news-releases/global-crowd-analytics-market-2018-2019--forecast-2024---key-players-are-nec-nokia--sightcorp-300786615.html",
+            "title": "Global Crowd Analytics Market 2018-2019 & Forecast to 2024"
+          }
+        }
       ]
     },
     "tech:cultural-heritage-preservation-e2223d7b-d184-44de-9eca-9b3709ba2c53": {
@@ -5699,16 +5887,6 @@
           "level": 2,
           "reached_on": "1860",
           "event": "Meydenbauer wrote a memorandum to the Prussian state conservator von Quast formulating the first basic ideas of photogrammetry for documenting monuments.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.uni-marburg.de/de/fotomarburg/histfoto/gliederung/messbilder/messbildverfahren",
-            "title": "Messbildverfahren (Meydenbauer)"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1867",
-          "event": "First tests of Meydenbauer's purpose-built measuring camera on a town church and terrain in Freyburg an der Unstrut.",
           "confidence": "medium",
           "source": {
             "url": "https://www.uni-marburg.de/de/fotomarburg/histfoto/gliederung/messbilder/messbildverfahren",
@@ -6385,6 +6563,164 @@
         }
       ]
     },
+    "tech:zero-knowledge-infrastructure-883cc188-b954-4832-89cb-61b381d3a3b9": {
+      "level": 8,
+      "explainer": "zero-knowledge-infrastructure",
+      "explainer_text": {
+        "headline": "The verifier checks a proof of the computation and never sees the data behind it.",
+        "caption": "Identity and compliance checks can be verified while the underlying data stays private, though performance still needs work."
+      },
+      "description": [
+        "It works in real use, and early adopters use it.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
+        "A zero-knowledge proof starts with a prover, who holds private data and builds mathematical evidence that a claim about it is true. A verifier checks that evidence and learns whether the claim holds, without seeing the data. Compact forms, called zk-SNARKs and zk-STARKs, let a tiny proof confirm a very large computation quickly.",
+        "The proofs let someone show they are old enough without sharing other details, or let a blockchain accept work computed elsewhere without repeating it. The burden falls on the prover: building a proof takes time, and the circuits that encode each computation are hard to audit."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1985",
+          "event": "Goldwasser, Micali and Rackoff conceive zero-knowledge proofs in 'The Knowledge Complexity of Interactive Proof-Systems'.",
+          "confidence": "high",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Zero-knowledge_proof",
+            "title": "Zero-knowledge proof"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1986",
+          "event": "Fiat and Shamir publish 'How to Prove Yourself', which proposes identification and signature schemes for smart cards and other microprocessor devices.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.cerias.purdue.edu/apps/reports_and_papers/view/995",
+            "title": "How to Prove Yourself: Practical Solutions to Identification and Signature Problems"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2013-05",
+          "event": "Pinocchio, an implemented general-purpose zero-knowledge-capable verifiable computation system with a C compiler, shows 288-byte proofs and verification in about 10 ms.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.microsoft.com/en-us/research/publication/pinocchio-nearly-practical-verifiable-computation/",
+            "title": "Pinocchio: Nearly Practical Verifiable Computation"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2014-05-18",
+          "event": "Zerocash presents a complete zk-SNARK-based decentralized anonymous payment system with implementation and measurements, the base of Zcash.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Zero-knowledge_proof",
+            "title": "Zero-knowledge proof"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2015-11-20",
+          "event": "IBM makes Identity Mixer, which uses zero-knowledge proofs to authenticate users without collecting personal data, available to developers on its Bluemix cloud platform.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://prnewswire.com/news-releases/media-alert-new-ibm-cloud-tool-eliminates-the-need-for-users-to-share-personal-data-with-apps-300182524.html",
+            "title": null
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2015,
+          "statement": "With all of the hacking scandals that plagued us in 2015, some organizations are turning to zero-knowledge proofs, which allows one party to verify data without conveying any additional information (like how or why the mathematical statement is true).",
+          "verdict": "persisted",
+          "about": {
+            "title": "Zero-Knowledge Proofs",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2016-003"
+        },
+        {
+          "year": 2016,
+          "statement": "With all of the hacking scandals that have plagued us in the past few years, smart businesses and organizations are turning to zero-knowledge proofs, which allows one party to verify data without conveying any additional information (like how or why the mathematical statement is true).",
+          "verdict": "persisted",
+          "about": {
+            "title": "Zero-Knowledge Proofs",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2017-009"
+        },
+        {
+          "year": 2019,
+          "statement": "Zero-Knowledge Proofs Go Commercial",
+          "verdict": "persisted",
+          "about": {
+            "title": "Zero-Knowledge Proofs Go Commercial",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-078"
+        },
+        {
+          "year": 2020,
+          "statement": "With all of the hacking scandals that have plagued us in the past several years, we will see an increase in popularity of something called “zero-knowledge proofs,” which allow one side to verify data without conveying any additional information (such as how or why something is true).",
+          "verdict": "persisted",
+          "about": {
+            "title": "Zero-Knowledge Proofs Go Commercial",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-329"
+        },
+        {
+          "year": 2021,
+          "statement": "With all the hacking scandals that have plagued us in the past several years, we will see a transition to something called zero-knowledge proofs, which allow one party to verify data without conveying any additional information.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Zero-Knowledge Proofs Go Commercial",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-305"
+        },
+        {
+          "year": 2022,
+          "statement": "With all the hacking scandals that have plagued us in the past several years, we will see a transition to something called zero-knowledge proofs, which allow one party to verify data without conveying any additional information.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Zero-Knowledge Proofs Go Commercial",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-324"
+        },
+        {
+          "year": 2023,
+          "statement": "With all the hacking scandals that have plagued us in the past several years, we will begin to see a transition to something called zero-knowledge proofs, which allow one party to verify data without conveying any additional information.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Zero-Knowledge Proofs Go Commercial",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-527"
+        },
+        {
+          "year": 2024,
+          "statement": "Zero-knowledge proofs (ZKPs) aren’t new: They were theorized back in the 1980s by researchers at New York University and were first deployed at scale with the 2016 launch of ZCash, a privacy-focused cryptocurrency based on bitcoin’s codebase.",
+          "verdict": null,
+          "about": {
+            "title": "Zero-Knowledge Proofs",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-118"
+        },
+        {
+          "year": 2025,
+          "statement": "Advanced cryptographic technology, particularly “zero-knowledge proofs” (ZKPs), is revolutionizing blockchain capabilities.",
+          "verdict": null,
+          "about": {
+            "title": "Advanced Cyptography for Privacy and Efficiency",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-132"
+        }
+      ]
+    },
     "tech:museum-conservation-lighting-7d7f5fbe-cb97-479e-831d-31a9b20b6712": {
       "level": 7,
       "explainer": "museum-conservation-lighting",
@@ -6411,12 +6747,12 @@
         },
         {
           "level": 3,
-          "reached_on": "1989",
-          "event": "David Saunders of the National Gallery, London published tests of several types of filters that remove ultraviolet radiation from artificial light sources for lighting paintings, alongside colour rendering.",
+          "reached_on": "1966",
+          "event": "Tim Padfield and Sheila Landi published new fading tests of natural dyes under fluorescent lamps and reported that ultraviolet absorbers over light sources increase the light-fastness of most, but not all, dyes.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.nationalgallery.org.uk/paintings/research/technical-bulletin/ultra-violet-filters-for-artificial-light-sources",
-            "title": "Ultra-Violet Filters for Artificial Light Sources, National Gallery Technical Bulletin Vol. 13"
+            "url": "https://www.conservationphysics.org/fading/fade.html",
+            "title": "The light-fastness of the natural dyes (Studies in Conservation 11, 1966)"
           }
         },
         {
@@ -6618,219 +6954,33 @@
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-132"
         }
       ]
-    },
-    "tech:zero-knowledge-infrastructure-883cc188-b954-4832-89cb-61b381d3a3b9": {
-      "level": 8,
-      "explainer": "zero-knowledge-infrastructure",
-      "explainer_text": {
-        "headline": "The verifier checks a proof of the computation and never sees the data behind it.",
-        "caption": "Identity and compliance checks can be verified while the underlying data stays private, though performance still needs work."
-      },
-      "description": [
-        "It works in real use, and early adopters use it.",
-        "No record yet: Cost, Barriers, Fiction, Dependencies.",
-        "A zero-knowledge proof starts with a prover, who holds private data and builds mathematical evidence that a claim about it is true. A verifier checks that evidence and learns whether the claim holds, without seeing the data. Compact forms, called zk-SNARKs and zk-STARKs, let a tiny proof confirm a very large computation quickly.",
-        "The proofs let someone show they are old enough without sharing other details, or let a blockchain accept work computed elsewhere without repeating it. The burden falls on the prover: building a proof takes time, and the circuits that encode each computation are hard to audit."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1985",
-          "event": "Goldwasser, Micali and Rackoff conceive zero-knowledge proofs in 'The Knowledge Complexity of Interactive Proof-Systems'.",
-          "confidence": "high",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Zero-knowledge_proof",
-            "title": "Zero-knowledge proof"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1986",
-          "event": "Fiat and Shamir publish 'How to Prove Yourself', which proposes identification and signature schemes for smart cards and other microprocessor devices.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.cerias.purdue.edu/apps/reports_and_papers/view/995",
-            "title": "How to Prove Yourself: Practical Solutions to Identification and Signature Problems"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2013-05",
-          "event": "Pinocchio, an implemented general-purpose zero-knowledge-capable verifiable computation system with a C compiler, shows 288-byte proofs and verification in about 10 ms.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.microsoft.com/en-us/research/publication/pinocchio-nearly-practical-verifiable-computation/",
-            "title": "Pinocchio: Nearly Practical Verifiable Computation"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2014-05-18",
-          "event": "Zerocash presents a complete zk-SNARK-based decentralized anonymous payment system with implementation and measurements, the base of Zcash.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Zero-knowledge_proof",
-            "title": "Zero-knowledge proof"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2016-01-26",
-          "event": "Zcash releases an alpha Technology Preview. Developers connect to a live public testnet and make fully private transactions with play-money coins.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://bitcoinmagazine.com/business/zcash-a-privacy-focused-alternative-to-bitcoin-launches-technology-preview-1453821228",
-            "title": "Zcash, a privacy-focused alternative to Bitcoin, launches technology preview"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2019-12-05",
-          "event": "Loopring 3.0 zkRollup protocol deployed on Ethereum mainnet. WeDEX opens a beta to about 100 invited real users on 2019-12-21.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://loopring.substack.com/p/loopring-bi-weekly-update-12222019",
-            "title": "Loopring Bi-Weekly Update — 12/22/2019"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2020-06",
-          "event": "StarkWare launches StarkEx on Ethereum and sells it as software-as-a-service. dYdX, Sorare, ImmutableX and Rhino use it.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.theblock.co/post/237064/starkex-layer-2-records-1-trillion-in-on-chain-trading-volume-since-june-2020",
-            "title": "StarkEx layer 2 records $1 trillion in on-chain trading volume since June 2020"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2015,
-          "statement": "With all of the hacking scandals that plagued us in 2015, some organizations are turning to zero-knowledge proofs, which allows one party to verify data without conveying any additional information (like how or why the mathematical statement is true).",
-          "verdict": "persisted",
-          "about": {
-            "title": "Zero-Knowledge Proofs",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2016-003"
-        },
-        {
-          "year": 2016,
-          "statement": "With all of the hacking scandals that have plagued us in the past few years, smart businesses and organizations are turning to zero-knowledge proofs, which allows one party to verify data without conveying any additional information (like how or why the mathematical statement is true).",
-          "verdict": "persisted",
-          "about": {
-            "title": "Zero-Knowledge Proofs",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2017-009"
-        },
-        {
-          "year": 2019,
-          "statement": "Zero-Knowledge Proofs Go Commercial",
-          "verdict": "persisted",
-          "about": {
-            "title": "Zero-Knowledge Proofs Go Commercial",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-078"
-        },
-        {
-          "year": 2020,
-          "statement": "With all of the hacking scandals that have plagued us in the past several years, we will see an increase in popularity of something called “zero-knowledge proofs,” which allow one side to verify data without conveying any additional information (such as how or why something is true).",
-          "verdict": "persisted",
-          "about": {
-            "title": "Zero-Knowledge Proofs Go Commercial",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-329"
-        },
-        {
-          "year": 2021,
-          "statement": "With all the hacking scandals that have plagued us in the past several years, we will see a transition to something called zero-knowledge proofs, which allow one party to verify data without conveying any additional information.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Zero-Knowledge Proofs Go Commercial",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-305"
-        },
-        {
-          "year": 2022,
-          "statement": "With all the hacking scandals that have plagued us in the past several years, we will see a transition to something called zero-knowledge proofs, which allow one party to verify data without conveying any additional information.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Zero-Knowledge Proofs Go Commercial",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-324"
-        },
-        {
-          "year": 2023,
-          "statement": "With all the hacking scandals that have plagued us in the past several years, we will begin to see a transition to something called zero-knowledge proofs, which allow one party to verify data without conveying any additional information.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Zero-Knowledge Proofs Go Commercial",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-527"
-        },
-        {
-          "year": 2024,
-          "statement": "Zero-knowledge proofs (ZKPs) aren’t new: They were theorized back in the 1980s by researchers at New York University and were first deployed at scale with the 2016 launch of ZCash, a privacy-focused cryptocurrency based on bitcoin’s codebase.",
-          "verdict": null,
-          "about": {
-            "title": "Zero-Knowledge Proofs",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-118"
-        },
-        {
-          "year": 2025,
-          "statement": "Advanced cryptographic technology, particularly “zero-knowledge proofs” (ZKPs), is revolutionizing blockchain capabilities.",
-          "verdict": null,
-          "about": {
-            "title": "Advanced Cyptography for Privacy and Efficiency",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-132"
-        }
-      ]
     }
   },
   "compare_finding": {
-    "text": "Venice, Barcelona, Kyoto, Machu Picchu and Angkor receive more visitors than in 2023, Petra and Galápagos fewer.",
+    "text": "Petra receives 49% fewer visitors than in 2019, Kyoto 17% more.",
     "line": "Visitors",
-    "since": 2023,
+    "since": 2019,
     "share": false,
     "maps": {
       "jordan-petra": {
-        "from": 1.155,
+        "from": 1.135,
         "to": 0.58255
       },
       "italy-venice": {
-        "from": 5.664611,
+        "from": 5.523283,
         "to": 5.858664999999999
       },
       "spain-barcelona": {
-        "from": 15.6,
+        "from": 16.1,
         "to": 16
       },
       "japan-kyoto": {
-        "from": 50.28,
+        "from": 53.52,
         "to": 62.79
       },
       "peru-machu-picchu": {
-        "from": 0.956,
+        "from": 1.585262,
         "to": 1.5423499999999999
-      },
-      "cambodia-angkor": {
-        "from": 0.7980689999999999,
-        "to": 0.955131
-      },
-      "ecuador-galapagos": {
-        "from": 0.32947499999999996,
-        "to": 0.290404
       }
     }
   }
